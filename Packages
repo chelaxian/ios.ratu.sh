@@ -1,3 +1,53 @@
+Package: com.eolnmsuk.antidarksword
+Version: 5.0.1
+Architecture: iphoneos-arm64
+Maintainer: EolnMsuk
+Installed-Size: 9260
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/com.eolnmsuk.antidarksword_5.0.1_iphoneos-arm64.deb
+Size: 7217042
+MD5sum: e1ef713883e19870c77a0d84ceda65ab
+SHA1: 90a46ded0a25f708c75d8600bbb1f5122812466c
+SHA256: b2287ad2ade857dd1a0a3dca9b5f8b4d203bf7d4c8d37ba55d24615e72bfcd10
+Section: Tweaks
+Description: Exploit mitigation tweak to defend against WebKit RCE and iMessage zero-click exploits like Coruna / DarkSword / BLASTPASS.
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/antidarkswordprefs/Resources/sicon.png
+Name: AntiDarkSword
+Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64.deb
+Size: 3078
+MD5sum: f32c0cb5bf0ab547672a206fd335e818
+SHA1: d0015870d21f087f20717691ab4739bdf4e8c080
+SHA256: a475c513c6e95e4f5d024eeebcc78fab4371d32d215a7fa098b42190a2e04dee
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64.deb
+Size: 3484
+MD5sum: b3da8fdbf1704b8744ea108148bed57b
+SHA1: 120b04f690b21d9c85584ea7c35627c5e2c744a9
+SHA256: 58cc920f479cb054350f02bf1ebffa702d9e22b33630cd0f0df40a37f2791d90
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
 Package: com.level3tjg.offloader
 Version: 0.0.6
 Architecture: iphoneos-arm64e
@@ -756,24 +806,6 @@ Name: Frida
 
 Package: ru.danpashin.twackup
 Version: 2.0.27
-Architecture: iphoneos-arm64e
-Maintainer: DanP
-Installed-Size: 4608
-Depends: firmware (>= 3.0)
-Filename: debs/ru.danpashin.twackup_2.0.27_iphoneos-arm64e.deb
-Size: 2261632
-MD5sum: de4e1817095903b0f9c2334219f132bf
-SHA1: 0524594ae8b33c4ab34962271ecdfe9b82a663be
-SHA256: 0d2e16158bdf63697e1e76ea4011b51c7aadf1e791cee0e60bb4bac239933f6d
-Section: Tweaks
-Priority: optional
-Homepage: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=twackupDp
-Description: Safe and fast iOS CLI utility for rebuilding DEBs and backing up packages
-License: GPL-3.0-only
-Name: Twackup (CLI)
-
-Package: ru.danpashin.twackup
-Version: 2.0.27
 Architecture: iphoneos-arm64
 Maintainer: DanP
 Installed-Size: 4608
@@ -783,6 +815,24 @@ Size: 2261690
 MD5sum: 86bc539873da8290b69cc67c2ca5029d
 SHA1: bca927c5e4aa07267b9ecb55976b655386819a1c
 SHA256: ed104877bb300e870b6fc14cf6455d06306c2c50f3d6e7a21e0f5fd2833bdc3e
+Section: Tweaks
+Priority: optional
+Homepage: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=twackupDp
+Description: Safe and fast iOS CLI utility for rebuilding DEBs and backing up packages
+License: GPL-3.0-only
+Name: Twackup (CLI)
+
+Package: ru.danpashin.twackup
+Version: 2.0.27
+Architecture: iphoneos-arm64e
+Maintainer: DanP
+Installed-Size: 4608
+Depends: firmware (>= 3.0)
+Filename: debs/ru.danpashin.twackup_2.0.27_iphoneos-arm64e.deb
+Size: 2261632
+MD5sum: de4e1817095903b0f9c2334219f132bf
+SHA1: 0524594ae8b33c4ab34962271ecdfe9b82a663be
+SHA256: 0d2e16158bdf63697e1e76ea4011b51c7aadf1e791cee0e60bb4bac239933f6d
 Section: Tweaks
 Priority: optional
 Homepage: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=twackupDp
@@ -826,17 +876,47 @@ Description: Safe and fast GUI utility for rebuilding DEBs and backing up packag
 License: GPL-3.0-only
 Name: Twackup (GUI)
 
+Package: sh.ratu.blobswapguard
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: chelaxian
+Depends: ellekit
+Filename: debs/sh.ratu.blobswapguard_1.3_iphoneos-arm64.deb
+Size: 3614
+MD5sum: 3ca7380f00698ad401fe5e9bfa1b3ad7
+SHA1: be78d3db0e4e1574a4aabaceec1082da7fe3bbdb
+SHA256: 2806b30a73f3c444afb05a85943dddb7ee82c46f416577cfeef258cef885d4f3
+Section: Tweaks
+Description: Blocks the blobswap sandbox escape via the Shortcuts daemon
+Author: chelaxian
+Name: BlobswapGuard
+
+Package: sh.ratu.mediaguard
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: chelaxian
+Depends: ellekit
+Filename: debs/sh.ratu.mediaguard_1.0_iphoneos-arm64.deb
+Size: 7110
+MD5sum: 22d9ec88ff32e3a79031925609965fd5
+SHA1: 3004153cdddea81047ffc140c7c568b8bb89f7bd
+SHA256: 28a75a9b4590a468d579a12b0af5aa17a9862b46b33d8d2e8ac03ee1d0ce0291
+Section: Tweaks
+Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
+Author: chelaxian
+Name: MediaGuard
+
 Package: wiki.qaq.ighostty
 Version: 0.2.6
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Installed-Size: 18808
 Depends: firmware (>= 15.0), uikittools
-Filename: debs/wiki.qaq.ighostty_0.2.6_iphoneos-arm64.deb
-Size: 8222628
-MD5sum: 4e2300ca4dabdf0315c033640fac097c
-SHA1: ddc7b62594ea16f87a3d603a509aa0a82dbffc16
-SHA256: 1d627054be9a986fc09d878ceba659d615120360748c68002edb844e794535c6
+Filename: debs/wiki.qaq.ighostty_0.2.6_iphoneos-arm64e.deb
+Size: 8224580
+MD5sum: 33dcdba1ff11fcf4dedb94f3f6766599
+SHA1: e2b3011bb55bc4c72e6ef1b3f86c75ee1b2f3e91
+SHA256: 2756acaeffc92743b5ef36ed080686463b9b16d2c7e0f831a84339dd76c443d8
 Section: Tweaks
 Priority: optional
 Description: Ghostty-powered terminal for jailbroken iOS
@@ -855,15 +935,15 @@ Name: iGhostty
 
 Package: wiki.qaq.ighostty
 Version: 0.2.6
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Installed-Size: 18808
 Depends: firmware (>= 15.0), uikittools
-Filename: debs/wiki.qaq.ighostty_0.2.6_iphoneos-arm64e.deb
-Size: 8224580
-MD5sum: 33dcdba1ff11fcf4dedb94f3f6766599
-SHA1: e2b3011bb55bc4c72e6ef1b3f86c75ee1b2f3e91
-SHA256: 2756acaeffc92743b5ef36ed080686463b9b16d2c7e0f831a84339dd76c443d8
+Filename: debs/wiki.qaq.ighostty_0.2.6_iphoneos-arm64.deb
+Size: 8222628
+MD5sum: 4e2300ca4dabdf0315c033640fac097c
+SHA1: ddc7b62594ea16f87a3d603a509aa0a82dbffc16
+SHA256: 1d627054be9a986fc09d878ceba659d615120360748c68002edb844e794535c6
 Section: Tweaks
 Priority: optional
 Description: Ghostty-powered terminal for jailbroken iOS

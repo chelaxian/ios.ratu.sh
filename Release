@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Rootless and RootHide jailbreak packages
-Date: Wed, 18 Nov 2026 17:49:14 +0000
+Date: Fri, 25 Dec 2026 18:04:40 +0000
 MD5Sum:
- 36f7c8ab6f3e7556e37496d767a77242            43206 Packages
- 4d0f49035583b129d0b627e108f3e990            12681 Packages.bz2
- 65b95e486017f905898b199a283a961f            13094 Packages.gz
+ 0636b08889bc10af5df834d693378436            46127 Packages
+ 238dc7e58304f09b2bc44633ef3876b9            13608 Packages.bz2
+ 194a7c4090c982cccd5ae63be1194b8e            14170 Packages.gz
 SHA1:
- e8325cb4466e07cbc15201bc8682d6f9af2a25f1            43206 Packages
- b14dfe15abe36e692f43ee873f296708dc079767            12681 Packages.bz2
- 68dd5597c8fa755eab32dbbeb50e1637a83949e4            13094 Packages.gz
+ 34b1554df8fd519a9c8d5b6597d4ebe2d096d6e3            46127 Packages
+ 1586a282d7954263e36a649792c676e73a679a91            13608 Packages.bz2
+ 063c797277f83655a019d2e80e63f8102ef94294            14170 Packages.gz
 SHA256:
- baf65c90c44c0183bad9776fbc6227b09bc8194dae71caa6dfcd9bb924d29038            43206 Packages
- dc530adc2306e094e10eb2dcabf0883ba0ff9577787d5a3bb8edb5b3a304e725            12681 Packages.bz2
- 601c696a4b29904c97a5ca8ee2f31a920064ba54bf6fa062bb91f95bc55e4c5e            13094 Packages.gz
+ 3e52b125b269be5b3b38945b713088111a1c491a13a81f9d973db2760a0907e4            46127 Packages
+ e2fbb77636485fc65b7616228fc71bc1cefebb5f89cb87d394292a96c561f2e6            13608 Packages.bz2
+ a6857c6c548c90f4b36b419f7b4fdef7f47c0e3ebd38bc875623e8a5b4d96bd2            14170 Packages.gz
