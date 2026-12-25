@@ -1,0 +1,1 @@
+{ Filter = { Bundles = ( "com.apple.MobileSMS", "com.apple.mobilemail", "net.whatsapp.WhatsApp", "ph.telegra.Telegraph", "org.whispersystems.signal", "com.burbn.instagram", "com.facebook.Messenger", "com.viber", "app.swiftgram.ios" ); Executables = ( "imagent", "IMTranscoderAgent", "MessagesBlastDoorService" ); Mode = "Any"; }; }
