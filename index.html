@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#121417">
   <title>ios.ratu.sh</title>
@@ -48,6 +49,10 @@
     }
     .segments button[aria-selected="true"] { background: #424852; color: #fff; }
     .summary { display: flex; justify-content: space-between; gap: 16px; margin: 22px 0 10px; color: #949ba5; font-size: 14px; }
+    .compat { margin: 0 0 10px; color: #aeb4bd; font-size: 14px; }
+    .compat summary { cursor: pointer; }
+    .compat table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    .compat th, .compat td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid #343941; }
     .package-group { margin-top: 24px; }
     .group-heading {
       display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
@@ -108,7 +113,7 @@
       <img class="repo-icon" src="/CydiaIcon.png" alt="">
       <div class="brand">
         <h1>ios.ratu.sh</h1>
-        <p class="subtitle" data-i18n="subtitle">Packages for Dopamine 3.x / RootHide Bootstrap 2.x and other modern rootless jailbreaks</p>
+        <p class="subtitle" data-i18n="subtitle">Packages for Dopamine (rootless) and RootHide (Relaxin, Bootstrap) jailbreaks</p>
       </div>
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -134,7 +139,20 @@
         <button type="button" role="tab" data-filter="archive" aria-selected="false" data-i18n="tab_archive">Archive</button>
       </div>
     </div>
-    <div class="summary"><span id="package-count">…</span><span>iOS 15.0 - 26.0.1</span></div>
+    <div class="summary"><span id="package-count">…</span><span>iOS 15.0 - 18.7.1 · 26.0 - 26.0.1</span></div>
+    <details class="compat">
+      <summary data-i18n="compat_title">Supported jailbreaks and iOS versions</summary>
+      <table>
+        <thead><tr><th data-i18n="compat_chip">Chip</th><th>Dopamine</th><th>RootHide Relaxin</th></tr></thead>
+        <tbody>
+          <tr><td>A8 – A11</td><td>15.0 – 18.7.1 (arm64)</td><td>A10: 16.1 – 18.7.1<br>A11: 16.1 – 16.7.16</td></tr>
+          <tr><td>A12 / A13</td><td>15.0 – 18.7.1, 26.0 – 26.0.1</td><td>16.1 – 18.7.1, 26.0 – 26.0.1</td></tr>
+          <tr><td>A14 – A16 / M1 – M2</td><td>15.0 – 17.3.1</td><td>16.1 – 17.3.1</td></tr>
+          <tr><td>A17</td><td>–</td><td>17.0 – 17.3.1</td></tr>
+        </tbody>
+      </table>
+      <p data-i18n="compat_note">This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide builds have not been run on a device.</p>
+    </details>
     <div id="catalog" class="loading">Loading…</div>
   </main>
 
@@ -147,7 +165,9 @@
   (() => {
     const I18N = {
       en: {
-        subtitle: 'Packages for Dopamine 3.x / RootHide Bootstrap 2.x and other modern rootless jailbreaks',
+        subtitle: 'Packages for Dopamine (rootless) and RootHide (Relaxin, Bootstrap) jailbreaks',
+        compat_title: 'Supported jailbreaks and iOS versions', compat_chip: 'Chip',
+        compat_note: 'This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide builds have not been run on a device.',
         add: 'Add to Sileo', search: 'Search packages', category: 'Package category',
         tab_all: 'All', tab_tweaks: 'Tweaks', tab_security: 'Security', tab_tools: 'Tools', tab_libraries: 'Libraries', tab_archive: 'Archive',
         loading_index: 'Loading index…', reading: 'Reading Packages…',
@@ -161,7 +181,9 @@
         index_unavailable: 'Index unavailable', load_failed: msg => 'Failed to load Packages: ' + msg
       },
       ru: {
-        subtitle: 'Пакеты для Dopamine 3.x / RootHide Bootstrap 2.x и других современных rootless-джейлбрейков',
+        subtitle: 'Пакеты для джейлбрейков Dopamine (rootless) и RootHide (Relaxin, Bootstrap)',
+        compat_title: 'Поддерживаемые джейлбрейки и версии iOS', compat_chip: 'Чип',
+        compat_note: 'Это то, что поддерживают сами джейлбрейки (Relaxin: 16.1 – 16.4.1 экспериментально). У пакетов свои требования, и проверены они не на каждой версии. Защитные твики проверялись только на iOS 17.0 с Dopamine; их RootHide-сборки на устройстве не запускались.',
         add: 'Добавить в Sileo', search: 'Поиск по пакетам', category: 'Категория пакетов',
         tab_all: 'Все', tab_tweaks: 'Твики', tab_security: 'Безопасность', tab_tools: 'Инструменты', tab_libraries: 'Библиотеки', tab_archive: 'Архив',
         loading_index: 'Загрузка индекса…', reading: 'Читаю Packages…',
@@ -223,6 +245,7 @@
       'com.icraze.boringsslcertfix',
       'com.icraze.mobilebackupfix',
       'com.ratush.lockdown',
+      'com.roothide.lockdown',
       'sh.ratu.blobswapguard',
       'sh.ratu.mediaguard'
     ]);
@@ -404,11 +427,22 @@
       catalog.innerHTML = aptHtml + dylibHtml;
     }
 
-    tabs.forEach(tab => tab.addEventListener('click', () => {
+    // Every tab has its own address (/security/, /tweaks/, ...). The deploy workflow
+    // copies this page into those folders so the links open directly.
+    function selectTab(name) {
+      const tab = tabs.find(item => item.dataset.filter === name) || tabs.find(item => item.dataset.filter === 'all');
       activeFilter = tab.dataset.filter;
       tabs.forEach(item => item.setAttribute('aria-selected', String(item === tab)));
       render();
+    }
+    const tabFromPath = () => location.pathname.split('/').filter(Boolean)[0] || 'all';
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      const name = tab.dataset.filter;
+      const path = name === 'all' ? '/' : '/' + name + '/';
+      if (location.pathname !== path) history.pushState(null, '', path);
+      selectTab(name);
     }));
+    window.addEventListener('popstate', () => selectTab(tabFromPath()));
     search.addEventListener('input', render);
 
     // Load dylibs first (they do not depend on the APT index).
@@ -435,6 +469,7 @@
       render();
     }));
     applyStatic();
+    selectTab(tabFromPath());
     })();
   </script>
 </body>

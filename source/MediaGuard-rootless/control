@@ -1,9 +1,9 @@
 Package: sh.ratu.mediaguard
 Name: MediaGuard
-Version: 1.0
+Version: 1.1
 Architecture: iphoneos-arm64
 Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
 Maintainer: chelaxian
 Author: chelaxian
 Section: Tweaks
-Depends: ellekit
+Depends: ellekit, firmware (>= 15.0)

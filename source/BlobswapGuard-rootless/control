@@ -1,9 +1,9 @@
 Package: sh.ratu.blobswapguard
 Name: BlobswapGuard
-Version: 1.3
+Version: 1.4
 Architecture: iphoneos-arm64
 Description: Blocks the blobswap sandbox escape via the Shortcuts daemon
 Maintainer: chelaxian
 Author: chelaxian
 Section: Tweaks
-Depends: ellekit
+Depends: ellekit, firmware (>= 15.0)

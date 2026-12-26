@@ -106,7 +106,7 @@
     },
     "com.ratush.lockdown": {
       "ru": {
-        "Description": "Усиление защиты JavaScriptCore в WebContent на iOS 17.0. Rootless-порт для Dopamine, включён по умолчанию. Совместимость в работе нужно проверить."
+        "Description": "Усиление защиты JavaScriptCore в WebContent. Rootless-порт оригинала от roothide для Dopamine, только iOS 17.0. Включён по умолчанию."
       }
     },
     "com.ratush.ratutether": {
@@ -159,27 +159,32 @@
     },
     "com.icraze.boringsslcertfix": {
       "ru": {
-        "Description": "Закрывает CVE-2026-114015: подмену TLS-сертификата (перехват трафика, обход запроса AirDrop). Автор iCrazeiOS, пакет без изменений."
+        "Description": "Закрывает CVE-2026-114015: подмену TLS-сертификата (перехват трафика, обход запроса AirDrop). Автор iCrazeiOS; RootHide-версия переупакована без изменения кода. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "com.icraze.mobilebackupfix": {
       "ru": {
-        "Description": "Закрывает CVE-2026-145459: вредоносная база SQLite при резервном копировании. Автор iCrazeiOS, пакет без изменений."
+        "Description": "Закрывает CVE-2026-145459: вредоносная база SQLite при резервном копировании. Автор iCrazeiOS; RootHide-версия переупакована без изменения кода. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "com.eolnmsuk.antidarksword": {
       "ru": {
-        "Description": "Снижает риск от веб-эксплойтов (Coruna, DarkSword) и атак через сообщения: отключает JIT, меняет User-Agent, блокирует вложения. Автор EolnMsuk, GPL-3.0, пакет без изменений."
+        "Description": "Снижает риск от веб-эксплойтов (Coruna, DarkSword) и атак через сообщения: отключает JIT, меняет User-Agent, блокирует вложения. Автор EolnMsuk, GPL-3.0, официальные сборки без изменений. Dopamine и RootHide, iOS 15.0+."
       }
     },
     "sh.ratu.blobswapguard": {
       "ru": {
-        "Description": "Не даёт сторонним приложениям читать чужие файлы через службу «Команд» (hotd0g / blobswap). Проверено на iOS 17.0 rootless."
+        "Description": "Не даёт сторонним приложениям читать чужие файлы через службу «Команд» (hotd0g / blobswap). Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "sh.ratu.mediaguard": {
       "ru": {
-        "Description": "Отклоняет DNG-картинки и звук APAC в мессенджерах и почте (CVE-2025-43300, CVE-2025-31200). Снимки ProRAW там не откроются. Проверено на iOS 17.0 rootless."
+        "Description": "Отклоняет DNG-картинки и звук APAC в мессенджерах и почте (CVE-2025-43300, CVE-2025-31200). Снимки ProRAW там не откроются. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
+      }
+    },
+    "com.roothide.lockdown": {
+      "ru": {
+        "Description": "Усиление защиты JavaScriptCore в WebContent. Оригинальный пакет roothide для RootHide, iOS 15.0+, без изменений (GPL-3.0, github.com/roothide/lockdown). Включён по умолчанию."
       }
     }
   }

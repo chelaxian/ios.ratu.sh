@@ -21,6 +21,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Give every catalog tab its own address
+        run: |
+          for tab in tweaks security tools libraries dylibs archive; do
+            mkdir -p "$tab" && cp index.html "$tab/index.html"
+          done
+
       - name: Upload static APT repository
         uses: actions/upload-pages-artifact@v3
         with:
