@@ -127,6 +127,7 @@
       <div class="segments" role="tablist" data-i18n-aria="category">
         <button type="button" role="tab" data-filter="all" aria-selected="true" data-i18n="tab_all">All</button>
         <button type="button" role="tab" data-filter="tweaks" aria-selected="false" data-i18n="tab_tweaks">Tweaks</button>
+        <button type="button" role="tab" data-filter="security" aria-selected="false" data-i18n="tab_security">Security</button>
         <button type="button" role="tab" data-filter="tools" aria-selected="false" data-i18n="tab_tools">Tools</button>
         <button type="button" role="tab" data-filter="libraries" aria-selected="false" data-i18n="tab_libraries">Libraries</button>
         <button type="button" role="tab" data-filter="dylibs" aria-selected="false">Dylibs</button>
@@ -148,9 +149,9 @@
       en: {
         subtitle: 'Packages for Dopamine 3.x / RootHide Bootstrap 2.x and other modern rootless jailbreaks',
         add: 'Add to Sileo', search: 'Search packages', category: 'Package category',
-        tab_all: 'All', tab_tweaks: 'Tweaks', tab_tools: 'Tools', tab_libraries: 'Libraries', tab_archive: 'Archive',
+        tab_all: 'All', tab_tweaks: 'Tweaks', tab_security: 'Security', tab_tools: 'Tools', tab_libraries: 'Libraries', tab_archive: 'Archive',
         loading_index: 'Loading index…', reading: 'Reading Packages…',
-        group_tweaks: 'Tweaks', group_tools: 'Tools', group_libraries: 'System components and libraries', group_archive: 'Archive',
+        group_tweaks: 'Tweaks', group_security: 'Protection against iOS vulnerabilities', group_tools: 'Tools', group_libraries: 'System components and libraries', group_archive: 'Archive',
         group_dylibs: 'Dylibs — for injection via Sideloadly / TrollFools',
         count_of: (a, b) => a + ' of ' + b, count_dylib: n => n + ' dylib',
         none: 'Nothing found',
@@ -162,9 +163,9 @@
       ru: {
         subtitle: 'Пакеты для Dopamine 3.x / RootHide Bootstrap 2.x и других современных rootless-джейлбрейков',
         add: 'Добавить в Sileo', search: 'Поиск по пакетам', category: 'Категория пакетов',
-        tab_all: 'Все', tab_tweaks: 'Твики', tab_tools: 'Инструменты', tab_libraries: 'Библиотеки', tab_archive: 'Архив',
+        tab_all: 'Все', tab_tweaks: 'Твики', tab_security: 'Безопасность', tab_tools: 'Инструменты', tab_libraries: 'Библиотеки', tab_archive: 'Архив',
         loading_index: 'Загрузка индекса…', reading: 'Читаю Packages…',
-        group_tweaks: 'Твики', group_tools: 'Инструменты', group_libraries: 'Системные компоненты и библиотеки', group_archive: 'Архив',
+        group_tweaks: 'Твики', group_security: 'Защита от уязвимостей iOS', group_tools: 'Инструменты', group_libraries: 'Системные компоненты и библиотеки', group_archive: 'Архив',
         group_dylibs: 'Dylibs — для инъекции через Sideloadly / TrollFools',
         count_of: (a, b) => a + ' из ' + b, count_dylib: n => n + ' dylib',
         none: 'Ничего не найдено',
@@ -214,6 +215,16 @@
       'com.ratush.safeguard',
       'com.ratush.addtofolderfix',
       'com.choco.tg'
+    ]);
+
+    // Protection tweaks shown on the Security tab (they stay in their normal groups too).
+    const securityPackages = new Set([
+      'com.eolnmsuk.antidarksword',
+      'com.icraze.boringsslcertfix',
+      'com.icraze.mobilebackupfix',
+      'com.ratush.lockdown',
+      'sh.ratu.blobswapguard',
+      'sh.ratu.mediaguard'
     ]);
 
     function parseIndex(text) {
@@ -360,7 +371,7 @@
       const visible = packages.filter(item => {
         const kind = kindOf(item);
         const haystack = [pkgText(item, 'Name'), item.Package, pkgText(item, 'Description'), item.Section].join(' ').toLocaleLowerCase(lang);
-        return (activeFilter === 'all' || kind === activeFilter) && (!query || haystack.includes(query));
+        return (activeFilter === 'all' || (activeFilter === 'security' ? securityPackages.has(item.Package) && kind !== 'archive' : kind === activeFilter)) && (!query || haystack.includes(query));
       });
       const totalDylibs = dylibs.length;
       const totalCount = packages.length + totalDylibs;
@@ -368,14 +379,15 @@
       countLabel.textContent = t('count_of', visibleCount, totalCount);
       if (!visible.length && !(activeFilter === 'all' && totalDylibs)) { catalog.className = 'empty'; catalog.textContent = t('none'); return; }
 
-      const groups = ['tweaks', 'tools', 'libraries', 'archive'].map(kind => [kind, t('group_' + kind)]);
+      const kinds = activeFilter === 'security' ? ['security'] : ['tweaks', 'tools', 'libraries', 'archive'];
+      const groups = kinds.map(kind => [kind, t('group_' + kind)]);
       catalog.className = '';
       const aptHtml = groups.map(([kind, title]) => {
-        const items = visible.filter(item => kindOf(item) === kind);
+        const items = kind === 'security' ? visible : visible.filter(item => kindOf(item) === kind);
         if (!items.length) return '';
         const rows = items.map(item => {
-          const iconClass = kind === 'archive' ? 'archive' : kind === 'tweaks' ? '' : kind === 'libraries' ? 'library' : 'tool';
-          const symbol = kind === 'archive' ? '▣' : kind === 'tweaks' ? '⌁' : kind === 'libraries' ? 'L' : '›_';
+          const iconClass = kind === 'archive' ? 'archive' : kind === 'tweaks' || kind === 'security' ? '' : kind === 'libraries' ? 'library' : 'tool';
+          const symbol = kind === 'archive' ? '▣' : kind === 'tweaks' || kind === 'security' ? '⌁' : kind === 'libraries' ? 'L' : '›_';
           return `<li class="package-row">
             <span class="package-symbol ${iconClass}" aria-hidden="true">${symbol}</span>
             <div>
