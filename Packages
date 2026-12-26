@@ -16,6 +16,24 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/a
 Name: AntiDarkSword
 Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
 
+Package: com.eolnmsuk.antidarksword
+Version: 5.0.1
+Architecture: iphoneos-arm64e
+Maintainer: EolnMsuk
+Installed-Size: 9260
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (>= 15.0)
+Filename: debs/com.eolnmsuk.antidarksword_5.0.1_iphoneos-arm64e.deb
+Size: 7216966
+MD5sum: 08aa1d471aa58b6d2185180dd8fb349b
+SHA1: 9ae4d993afa723265d9d29df445e1e94657a359b
+SHA256: 8abd4cd12acf7b63cc72c236295bce7c1d869cffc7dea7648238577d79eb975c
+Section: Tweaks
+Description: Exploit mitigation tweak to defend against WebKit RCE and iMessage zero-click exploits like Coruna / DarkSword / BLASTPASS.
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/antidarkswordprefs/Resources/sicon.png
+Name: AntiDarkSword
+Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
+
 Package: com.icraze.boringsslcertfix
 Version: 1.2
 Architecture: iphoneos-arm64
@@ -31,6 +49,38 @@ Section: Tweaks
 Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
 Author: iCraze
 Name: BoringSSLCertFix
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 4836
+MD5sum: 288cab5515bd33c299605fdef789540d
+SHA1: b14d280e566d2c24edfaffda3bebb49626c28a3b
+SHA256: 7ed6ebaa0d4ad9d03d949fe1e732bbf0ff67962bf68e0ca5adbdb522f7378e17
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 5700
+MD5sum: 5a6eb7d0aa7b51b67947e13ba7af4a6d
+SHA1: 06677eb39b10a667a3bc5946b9a33cd8a1747831
+SHA256: f9b4b6407dbf89fd10c64a16bb370088ca6b07e7fd6250fb4db5848967f852e5
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
 
 Package: com.icraze.mobilebackupfix
 Version: 1.0
@@ -710,6 +760,22 @@ Description: Automatic round-robin proxy rotation for Telegram iOS and its forks
 Author: chelaxian
 Name: TGProxyRotation
 
+Package: com.roothide.lockdown
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.roothide.lockdown_2.0_iphoneos-arm64e.deb
+Size: 5256
+MD5sum: 6b62ffea6abd0054b8d32d3d32789c37
+SHA1: 1a5fdb1dbbf1389db596c2eb6b3aca3491a01818
+SHA256: 503928cc010c1b4c037ec31d714581ce59470837a8b6f225d3cc17509c317ac4
+Section: Tweaks
+Description: JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Enabled by default!
+Author: roothide
+Name: lockdown
+
 Package: com.thatmarcel.tweaks.neverheardofvpns
 Version: 1.1.0
 Architecture: iphoneos-arm64
@@ -877,30 +943,60 @@ License: GPL-3.0-only
 Name: Twackup (GUI)
 
 Package: sh.ratu.blobswapguard
-Version: 1.3
+Version: 1.4
 Architecture: iphoneos-arm64
 Maintainer: chelaxian
-Depends: ellekit
-Filename: debs/sh.ratu.blobswapguard_1.3_iphoneos-arm64.deb
-Size: 3614
-MD5sum: 3ca7380f00698ad401fe5e9bfa1b3ad7
-SHA1: be78d3db0e4e1574a4aabaceec1082da7fe3bbdb
-SHA256: 2806b30a73f3c444afb05a85943dddb7ee82c46f416577cfeef258cef885d4f3
+Depends: ellekit, firmware (>= 15.0)
+Filename: debs/sh.ratu.blobswapguard_1.4_iphoneos-arm64.deb
+Size: 6378
+MD5sum: dc9edf886b6d1d730a2709123b7248c2
+SHA1: 2903574e5e5d7fe434c5940b167b836fcff1fcbb
+SHA256: febedf7f423d4a170d8b1c8bd466c8ee19354a32307495c8281da615cf6980a9
+Section: Tweaks
+Description: Blocks the blobswap sandbox escape via the Shortcuts daemon
+Author: chelaxian
+Name: BlobswapGuard
+
+Package: sh.ratu.blobswapguard
+Version: 1.4
+Architecture: iphoneos-arm64e
+Maintainer: chelaxian
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/sh.ratu.blobswapguard_1.4_iphoneos-arm64e.deb
+Size: 6372
+MD5sum: ded575db0ae94283b541660307cb14af
+SHA1: 7a6c49d23e9ff0a851ad405a3b886d6a513909bc
+SHA256: e007e62aad7c0490e02116cb5d0ef404efe96777e85c99e5574c5581e027701b
 Section: Tweaks
 Description: Blocks the blobswap sandbox escape via the Shortcuts daemon
 Author: chelaxian
 Name: BlobswapGuard
 
 Package: sh.ratu.mediaguard
-Version: 1.0
+Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: chelaxian
-Depends: ellekit
-Filename: debs/sh.ratu.mediaguard_1.0_iphoneos-arm64.deb
-Size: 7110
-MD5sum: 22d9ec88ff32e3a79031925609965fd5
-SHA1: 3004153cdddea81047ffc140c7c568b8bb89f7bd
-SHA256: 28a75a9b4590a468d579a12b0af5aa17a9862b46b33d8d2e8ac03ee1d0ce0291
+Depends: ellekit, firmware (>= 15.0)
+Filename: debs/sh.ratu.mediaguard_1.1_iphoneos-arm64.deb
+Size: 7206
+MD5sum: 314ea837f11270a636b17bf74c8d09f3
+SHA1: 45a05417723b736b1b395d9a70bc0befb6c20f5e
+SHA256: 657a8278a422d8117159d1d96766dce047448960f80445d2858c2fb13cbae791
+Section: Tweaks
+Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
+Author: chelaxian
+Name: MediaGuard
+
+Package: sh.ratu.mediaguard
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: chelaxian
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/sh.ratu.mediaguard_1.1_iphoneos-arm64e.deb
+Size: 7204
+MD5sum: d8b3cb09de6cae04ea48181b7247beea
+SHA1: 2a129a6a141f5aec49677895a542cd9d0f78be97
+SHA256: 37ae7ffc2f0c77fa324d07ef2247e1a7b1f1a7ff0af1f7ae7edaccf54ad105e0
 Section: Tweaks
 Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
 Author: chelaxian
