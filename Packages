@@ -1,3 +1,33 @@
+Package: c.ghh.corelliumd
+Version: 0.0.1-5
+Architecture: iphoneos-arm64e
+Maintainer: chelaxian
+Depends: firmware (>= 15.0)
+Filename: debs/c.ghh.corelliumd_0.0.1-5+ratu1_iphoneos-arm64e.deb
+Size: 3092
+MD5sum: b9c82485d743943085445441687fb867
+SHA1: bc719b7d6c9df0f26eefb10335bba96ec609e5eb
+SHA256: f99797785f05ee9825b6d366b12db653fc361cfd32399c833689264a810b59a6
+Section: Security
+Description: Decoy "corelliumd" process: exploit chains such as Coruna stop when they believe they run in Corellium. Only the process-name check can be satisfied on a jailbreak without a writable system volume. Not needed if you have AntiDarkSword, which ships the same decoy.
+Author: untether (ghh-jb)
+Name: CorelliumDecoy
+
+Package: c.ghh.corelliumd
+Version: 0.0.1-5
+Architecture: iphoneos-arm64
+Maintainer: chelaxian
+Depends: firmware (>= 15.0)
+Filename: debs/c.ghh.corelliumd_0.0.1-5+ratu1_iphoneos-arm64.deb
+Size: 3128
+MD5sum: cd0e4b4463169c4486a8c4f06f20e069
+SHA1: 63a1e16277e3a2ce1bbc28746ab58ca0e8c3680c
+SHA256: cf626b8ec729c6d9f521cd8955a2900a21cf5be4c1456242875b43b78acf458d
+Section: Security
+Description: Decoy "corelliumd" process: exploit chains such as Coruna stop when they believe they run in Corellium. Only the process-name check can be satisfied on a jailbreak without a writable system volume. Not needed if you have AntiDarkSword, which ships the same decoy.
+Author: untether (ghh-jb)
+Name: CorelliumDecoy
+
 Package: com.eolnmsuk.antidarksword
 Version: 5.0.1
 Architecture: iphoneos-arm64
@@ -523,42 +553,42 @@ Author: opa334 <opa334@protonmail.com>
 Name: Choicy (Ratu.sh fork)
 
 Package: com.ratush.claude-code-ios
-Version: 2.1.112-8
-Architecture: iphoneos-arm64
-Maintainer: ratu.sh
-Depends: firmware (>= 15.0), zsh, ldid, wiki.qaq.ighostty (>= 0.2.6)
-Conflicts: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
-Replaces: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
-Provides: claude-code
-Filename: debs/com.ratush.claude-code-ios_2.1.112-8_iphoneos-arm64.deb
-Size: 46105764
-MD5sum: 61c58754f2112ded2224b001724d3745
-SHA1: 9ca7db99ab787f7afd07fae9da5b125802edc9c1
-SHA256: 5dc1d52620c4639ae31fc56571235e28e0c9141bb098c813d28bc4e9f9ad7091
-Section: Tweaks
-Homepage: https://github.com/chelaxian/claude-code-ios
-Description: Claude Code CLI for Dopamine. Tapping the home-screen app opens Claude Code in iGhostty through iGhostty's fixed ighostty://claude handoff, which accepts no arbitrary command or arguments. Based on the last JS release (2.1.112), bundled iOS Node with V8 JIT off, and iOS-patched ripgrep.
-Author: Anthropic (CLI); original iOS package by CyPwn/Bryan; repack by ba31k; iGhostty launcher by ratu.sh
-Name: Claude Code iOS (iGhostty launcher)
-
-Package: com.ratush.claude-code-ios
-Version: 2.1.112-8
+Version: 2.1.112-9
 Architecture: iphoneos-arm64e
 Maintainer: ratu.sh
-Depends: firmware (>= 15.0), zsh, ldid, wiki.qaq.ighostty (>= 0.2.6)
+Depends: firmware (>= 15.0), zsh, ldid, wiki.qaq.ighostvt (>= 1.7.0)
 Conflicts: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
 Replaces: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
 Provides: claude-code
-Filename: debs/com.ratush.claude-code-ios_2.1.112-8_iphoneos-arm64e.deb
-Size: 46106070
-MD5sum: b6a489a8e6ea4d3de45756aed2d20627
-SHA1: 0c44272a1fc4feda123d2b45ca5105071d9ede1c
-SHA256: 845256b49063a7e207d76958813608a9022942cbee80495af78104a1f8a11f13
+Filename: debs/com.ratush.claude-code-ios_2.1.112-9_iphoneos-arm64e.deb
+Size: 46009418
+MD5sum: 77efbe0cfc21f9a85f7f48ede2b54671
+SHA1: 67eab3abfb3e9e9073257cc98e93e6d5d6c11724
+SHA256: daf107b34edb8ec893256420174b43d38c24478da0b12dfb82aa590f459b3ce3
 Section: Tweaks
 Homepage: https://github.com/chelaxian/claude-code-ios
-Description: Claude Code CLI for RootHide. Tapping the home-screen app opens Claude Code in iGhostty through iGhostty's fixed ighostty://claude handoff, which accepts no arbitrary command or arguments. Based on the last JS release (2.1.112), bundled iOS Node with V8 JIT off, and iOS-patched ripgrep.
-Author: Anthropic (CLI); original iOS package by CyPwn/Bryan; repack by ba31k; iGhostty launcher by ratu.sh
-Name: Claude Code iOS (iGhostty launcher)
+Description: Claude Code CLI for RootHide. Tapping the home-screen app starts Claude Code in a new iGhostVT session; no URL can make it run anything else. Based on the last JS release (2.1.112), bundled iOS Node with V8 JIT off, and iOS-patched ripgrep.
+Author: Anthropic (CLI); original iOS package by CyPwn/Bryan; repack by ba31k; iGhostVT launcher by ratu.sh
+Name: Claude Code iOS (iGhostVT launcher)
+
+Package: com.ratush.claude-code-ios
+Version: 2.1.112-9
+Architecture: iphoneos-arm64
+Maintainer: ratu.sh
+Depends: firmware (>= 15.0), zsh, ldid, wiki.qaq.ighostvt (>= 1.7.0)
+Conflicts: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
+Replaces: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
+Provides: claude-code
+Filename: debs/com.ratush.claude-code-ios_2.1.112-9_iphoneos-arm64.deb
+Size: 46009466
+MD5sum: ec332eba7ff543275c0adf869b118b26
+SHA1: e8c4957636bacd9986474f7e4c22481756da765a
+SHA256: b86b3ca4419f97ecc2642e4ef0424c14bbb2aa74a58fdf2ac01f84eca0784867
+Section: Tweaks
+Homepage: https://github.com/chelaxian/claude-code-ios
+Description: Claude Code CLI for Dopamine. Tapping the home-screen app starts Claude Code in a new iGhostVT session; no URL can make it run anything else. Based on the last JS release (2.1.112), bundled iOS Node with V8 JIT off, and iOS-patched ripgrep.
+Author: Anthropic (CLI); original iOS package by CyPwn/Bryan; repack by ba31k; iGhostVT launcher by ratu.sh
+Name: Claude Code iOS (iGhostVT launcher)
 
 Package: com.ratush.crontweak
 Version: 1.2.0
