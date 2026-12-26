@@ -70,22 +70,20 @@ grep -E '^(Package|Name|Version|Architecture|Section|Filename|SHA256):' Packages
 
 ## Claude Code iOS
 
-`com.ratush.claude-code-ios` packages Claude Code 2.1.112 with the bundled iOS
-Node runtime and an iOS-patched ripgrep for Dopamine (`iphoneos-arm64`) and
-RootHide (`iphoneos-arm64e`). Its home-screen launcher asks **iGhostVT** (through
-`ighostvt-cli`) for a new session running the packaged Claude adapter, then opens
-that session with `ighostvt://session/<id>`.
+`com.ratush.claude-code-ios` has two lines.
 
-**Requirements:** iGhostVT 1.7.0 or later with icli, zsh and ldid. Every tap on
-the icon opens a new session. The iGhostVT launcher was tested on iOS 17.0 with
-Dopamine; the RootHide build has not been run on a device. After installation,
-authenticate once:
+- **2.1.358** (`iphoneos-arm64`, Dopamine, iOS 17 or later; tested on 17.0 only):
+  Anthropic's native build. The package does not contain Claude Code; during
+  installation it downloads the official macOS arm64 build, checks its SHA-256
+  and adapts it on the device. `claude-update` manages versions. Based on the
+  [MIT adapter by Taha Kerem Eris](https://github.com/TahaKeremEris/claude-code-ios);
+  source: [claude-code-ios/native](https://github.com/chelaxian/claude-code-ios/tree/main/native).
+- **2.1.112** (Dopamine `iphoneos-arm64` and RootHide `iphoneos-arm64e`, iOS 15+):
+  the last JavaScript release with a bundled iOS Node runtime. The RootHide build
+  has not been run on a device.
 
-```sh
-claude-auth
-```
-
-Then tap **Claude Code** on the home screen.
+Both need **iGhostVT** 1.7.0 or later for the home-screen icon; every tap opens a
+new session. Sign in with `/login` (2.1.358) or `claude-auth` (2.1.112).
 
 ## JetsamFix
 

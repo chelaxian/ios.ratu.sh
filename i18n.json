@@ -66,7 +66,7 @@
     },
     "com.ratush.claude-code-ios": {
       "ru": {
-        "Description": "Claude Code CLI для Dopamine. Нажатие на иконку на экране Домой открывает новую сессию Claude Code в iGhostVT (нужны iGhostVT и icli). Основан на последнем JS-релизе (2.1.112), со встроенным Node для iOS с выключенным V8 JIT и ripgrep, пропатченным для iOS."
+        "Description": "Родной Claude Code 2.1.358 для Dopamine на iOS 17 (проверено только на 17.0). Сам Claude Code в пакет не входит: при установке скачивается официальная сборка Anthropic (около 115 МБ), проверяется по SHA-256 и адаптируется на телефоне. Значок на экране Домой открывает его в iGhostVT. Для iOS 15–16 и RootHide остаётся версия 2.1.112."
       }
     },
     "com.ratush.crontweak": {
