@@ -307,7 +307,7 @@
       return item.variants.map(v => {
         const arch = v.architecture;
         const cls = arch === 'iphoneos-arm64e' ? 'roothide' : arch === 'iphoneos-arm64' ? 'rootless' : '';
-        const label = arch === 'iphoneos-arm64e' ? 'RootHide' : arch === 'iphoneos-arm64' ? 'Rootless' : arch;
+        const label = arch === 'iphoneos-arm64e' ? 'RootHide' : arch === 'iphoneos-arm64' ? 'Rootless' : arch === 'iphoneos-arm' ? 'Rootful' : arch;
         if (!v.filename) return `<span class="tag ${cls}">${escapeHtml(label)}</span>`;
         return `<a class="tag ${cls}" href="/${escapeAttr(v.filename)}" download title="${escapeAttr(t('download_deb', label))}">${escapeHtml(label)}</a>`;
       }).join('');

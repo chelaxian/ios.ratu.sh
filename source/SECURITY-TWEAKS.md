@@ -10,7 +10,7 @@ For anyone who wants to read the code before installing.
 | [Lockdown-roothide](Lockdown-roothide-upstream/) | [roothide/lockdown](https://github.com/roothide/lockdown) | 2.0 | GPL-3.0 |
 | [BoringSSLCertFix](BoringSSLCertFix/) | [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) | 1.2 | none stated by the author |
 | [MobileBackupFix](MobileBackupFix/) | [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) | 1.0 | none stated by the author |
-| [CorelliumDecoy](CorelliumDecoy/) (modified) | [ghh-jb/CorelliumDecoy](https://github.com/ghh-jb/CorelliumDecoy) | 0.0.1-5+ratu1 | GPL-3.0 |
+| [CorelliumDecoy](CorelliumDecoy/) | [ghh-jb/CorelliumDecoy](https://github.com/ghh-jb/CorelliumDecoy) | 0.0.1-5+debug (rootful only) | GPL-3.0 |
 
 ## Written for this repository
 

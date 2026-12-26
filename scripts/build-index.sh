@@ -91,7 +91,7 @@ lines = [
     "Suite: stable",
     "Version: 2.0",
     "Codename: ios",
-    "Architectures: iphoneos-arm64 iphoneos-arm64e",
+    "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
     "Description: Rootless and RootHide jailbreak packages",
     f"Date: {datetime.now(timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')}",

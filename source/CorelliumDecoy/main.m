@@ -6,7 +6,6 @@
 #include <CoreFoundation/CoreFoundation.h>
 #include <Foundation/Foundation.h>
 #include <signal.h>
-#include <fcntl.h>
 
 
 void logger(char* str) {
