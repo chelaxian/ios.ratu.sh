@@ -3,19 +3,19 @@ Label: ios.ratu.sh
 Suite: stable
 Version: 2.0
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Rootless and RootHide jailbreak packages
-Date: Sat, 26 Dec 2026 10:09:38 +0000
+Date: Sat, 26 Dec 2026 10:35:15 +0000
 MD5Sum:
- a064e9700f7e65bae0d69fd641aa9546            54007 Packages
- 25f413b36fe6d9459431e948d39e9fe2            15301 Packages.bz2
- 79d7dc951f8607f4a957e09d7a610d28            16088 Packages.gz
+ 1acc6dd0a61b888858773bdaee96ea31            53166 Packages
+ 4060d524ae7c0a4b04327e681cb88169            15149 Packages.bz2
+ 02b299e01ee4d9b3911224e5fa56b2af            15890 Packages.gz
 SHA1:
- 9aea70b413ebe65430a684565cb245378e4ef8b7            54007 Packages
- b6c128f0312965d373c5894943077125756022b7            15301 Packages.bz2
- 7ec54f5016a5205e0caeda796498acad1e5055d5            16088 Packages.gz
+ 23b29e77dac1048c21a674af0e2938f641324cf7            53166 Packages
+ 786fb3d591c32f6f9e86478c7c922b4558e7a39f            15149 Packages.bz2
+ 2aad568b9a1cda372f01d3632458c9ca6c20d598            15890 Packages.gz
 SHA256:
- 73e0eef47c46c2f3984aa0b0fb3e0960e1c021462692580127b447c8d8a9595b            54007 Packages
- 329524c9ed4535dd6a140d27a3f2703efcaca5c0901e489502dbcf6c0c6f532a            15301 Packages.bz2
- 0b220d4c4868ee6a8ea6e42786865680b116aa187ebc33e594e3488b122cd813            16088 Packages.gz
+ 9643d0bf139073ac73adcae7d30ec019bd925a1c0702cdc7bb8b359b4729c43c            53166 Packages
+ 585028bdf232e2a254b15c94cac2d723fca73f294b25712f9ba240a41dadc917            15149 Packages.bz2
+ 549c98679835c603ac71d3c634c524960376e41ba4305c1d894323ff9086ad5f            15890 Packages.gz
