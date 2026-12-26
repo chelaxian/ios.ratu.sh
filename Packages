@@ -692,24 +692,6 @@ Description: DNS diagnostics for Dopamine rootless iOS.
 Author: ratush
 Name: isdig (dig for iOS)
 
-Package: com.ratush.lockdown
-Version: 2.0+rootless1
-Architecture: iphoneos-arm64
-Maintainer: chelaxian
-Installed-Size: 168
-Depends: ellekit, firmware (>= 17.0), firmware (<< 17.1)
-Conflicts: com.roothide.lockdown
-Filename: debs/com.ratush.lockdown_2.0+rootless1_iphoneos-arm64.deb
-Size: 5268
-MD5sum: 8749aeb2a96f83e20c87b679cae7b7ac
-SHA1: c7f098533f63781d85826858f89f7f121f5651a7
-SHA256: f74e59dda216fe52f65f73227997bdb1b60d2fdd10a3218eb857307e5bc62b04
-Section: Tweaks
-Homepage: https://github.com/roothide/lockdown
-Description: JavaScriptCore hardening for WebContent on iOS 17.0. Dopamine rootless port; enabled by default. Runtime compatibility must be verified.
-Author: roothide, chelaxian (Dopamine port)
-Name: lockdown (Dopamine)
-
 Package: com.ratush.ratutether
 Version: 0.3.8
 Architecture: iphoneos-arm64
@@ -774,6 +756,24 @@ SHA256: 503928cc010c1b4c037ec31d714581ce59470837a8b6f225d3cc17509c317ac4
 Section: Tweaks
 Description: JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Enabled by default!
 Author: roothide
+Name: lockdown
+
+Package: com.roothide.lockdown
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: chelaxian
+Depends: ellekit, firmware (>= 17.0), firmware (<< 17.1)
+Conflicts: com.ratush.lockdown
+Replaces: com.ratush.lockdown
+Filename: debs/com.roothide.lockdown_2.0_iphoneos-arm64.deb
+Size: 8674
+MD5sum: 9088e654315db081dc3fe39a429be869
+SHA1: 62f5e9e5773ec26f3f9dce55a23659e47faa21c8
+SHA256: 3007c81b76473071cc1771e03787e4df9986423095b4ffa1a65e7bba224ce53e
+Section: Tweaks
+Homepage: https://github.com/roothide/lockdown
+Description: JavaScriptCore hardening for WebContent. RootHide: original roothide package, iOS 15.0+. Dopamine: rootless port, iOS 17.0 only.
+Author: roothide, chelaxian (Dopamine port)
 Name: lockdown
 
 Package: com.thatmarcel.tweaks.neverheardofvpns
