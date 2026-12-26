@@ -34,6 +34,34 @@ Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/a
 Name: AntiDarkSword
 Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
 
+Package: com.icli.icli
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: icli
+Depends: firmware (>= 15.0)
+Filename: debs/com.icli.icli_1.2.1_iphoneos-arm64e.deb
+Size: 1295724
+MD5sum: 00c80a80e6ea4e2d284455d149dac3b8
+SHA1: c568d28adbf4df664b9eff58a67156dcd58d23f1
+SHA256: c7e8a63295581047598f11dca5af88045b73838632fd79daf4ef78c4889c762a
+Section: Development
+Description: On-device iOS control CLI
+Name: icli
+
+Package: com.icli.icli
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: icli
+Depends: firmware (>= 15.0)
+Filename: debs/com.icli.icli_1.2.1_iphoneos-arm64.deb
+Size: 1296616
+MD5sum: 1698269da0c905261d29111f3f0ff27e
+SHA1: 073e3bd500ccb75b8967e7781dd435df2345e119
+SHA256: 126a65673bfcd4a23dac69df40afff9965ec013ffd01efd609138af453675aaa
+Section: Development
+Description: On-device iOS control CLI
+Name: icli
+
 Package: com.icraze.boringsslcertfix
 Version: 1.2
 Architecture: iphoneos-arm64
@@ -1055,4 +1083,52 @@ Description: Ghostty-powered terminal for jailbroken iOS
  arbitrary command or arguments.
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Name: iGhostty
+
+Package: wiki.qaq.ighostvt
+Version: 1.7.5-475
+Architecture: iphoneos-arm64e
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 17940
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
+Filename: debs/wiki.qaq.ighostvt_1.7.5-475_iphoneos-arm64e.deb
+Size: 7053412
+MD5sum: 9ff58ae24cc56618670a8937f5da409f
+SHA1: 90c4e2a5910cfffbcd4d4bcb42314f4a2150ce90
+SHA256: 3015c41ec9636daf51333512f1f5ba617f4bd0eece8bebbcfb1470794cd4377f
+Section: Utilities
+Priority: optional
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Name: iGhostVT
+Sileodepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
+
+Package: wiki.qaq.ighostvt
+Version: 1.7.5-475
+Architecture: iphoneos-arm64
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 17940
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
+Filename: debs/wiki.qaq.ighostvt_1.7.5-475_iphoneos-arm64.deb
+Size: 7057374
+MD5sum: e309f7520e912c6193a2432cf67841d4
+SHA1: 59c8d370bae02917082ad09c5a918aa585634c5d
+SHA256: 8f3b8e5c7b2f0b7b79210e460b6e30dd49db4635007127249582b2398abd95a4
+Section: Utilities
+Priority: optional
+Description: Ghostty-powered terminal for iOS
+ A real terminal on your device, drawn by the same engine as Ghostty on the
+ desktop. Your shell keeps running in the background, so a build you started
+ is still going when you switch apps and still there when you come back.
+ Runs on iPhone and iPad.
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Depiction: https://owngoal-dev.github.io/iGhostVT/
+Icon: https://owngoal-dev.github.io/iGhostVT/icon.png
+Name: iGhostVT
+Sileodepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
 
