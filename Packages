@@ -853,16 +853,16 @@ Author: Frida Developers <oleavr@nowsecure.com>
 Name: Frida
 
 Package: re.frida.server
-Version: 17.24.3
+Version: 17.32.3
 Architecture: iphoneos-arm64
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 78416
+Installed-Size: 79772
 Conflicts: re.frida.server64
-Filename: debs/re.frida.server_17.24.3_iphoneos-arm64.deb
-Size: 23504004
-MD5sum: 96bb3646de0e4ece017c58097a060947
-SHA1: d200c8f44113728b1b5cc02abff5f76048486a7b
-SHA256: 233a0133b027f41a24c7dddfa6e88bc49cf1f14a5066bc32c2523953f59d9e6d
+Filename: debs/re.frida.server_17.32.3_iphoneos-arm64.deb
+Size: 24076980
+MD5sum: 7c7d72d3adfa2ec07b7b6dc80dbc2f4f
+SHA1: 687a9f64f6a3fb4624c959998d6e2e3fc3d4444e
+SHA256: adc9d85275e581cffba6b301c7a74a14577d28b69b17cb2c4c54bacf63762d25
 Section: Development
 Priority: optional
 Homepage: https://frida.re/
