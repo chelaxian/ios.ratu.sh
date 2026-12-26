@@ -1,0 +1,9 @@
+Package: com.icraze.boringsslcertfix
+Name: BoringSSLCertFix
+Version: 1.2
+Architecture: iphoneos-arm
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 12.0)

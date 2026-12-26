@@ -1,0 +1,8 @@
+{
+    Filter = {
+        Executables = (
+            "backupd",
+            "BackupAgent2"
+        );
+    };
+}

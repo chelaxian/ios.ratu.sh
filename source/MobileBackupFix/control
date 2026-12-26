@@ -1,0 +1,9 @@
+Package: com.icraze.mobilebackupfix
+Name: MobileBackupFix
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate
