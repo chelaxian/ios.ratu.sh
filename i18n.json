@@ -181,6 +181,16 @@
       "ru": {
         "Description": "Усиление защиты JavaScriptCore в WebContent, включено по умолчанию. RootHide: оригинальный пакет roothide, iOS 15.0+. Dopamine: rootless-порт, только iOS 17.0."
       }
+    },
+    "wiki.qaq.ighostvt": {
+      "ru": {
+        "Description": "Терминал на движке Ghostty, преемник iGhostty. Оболочка продолжает работать в фоне. Официальные сборки OwnGoal Studio без изменений (MIT), iOS 15.0+. Нужен icli."
+      }
+    },
+    "com.icli.icli": {
+      "ru": {
+        "Description": "Консольная утилита управления iOS на устройстве, нужна для iGhostVT. Официальные сборки OwnGoal Studio без изменений (MIT), iOS 15.0+."
+      }
     }
   }
 }
