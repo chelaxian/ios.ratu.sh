@@ -576,6 +576,25 @@ Description: Claude Code CLI for Dopamine. Tapping the home-screen app starts Cl
 Author: Anthropic (CLI); original iOS package by CyPwn/Bryan; repack by ba31k; iGhostVT launcher by ratu.sh
 Name: Claude Code iOS (iGhostVT launcher)
 
+Package: com.ratush.claude-code-ios
+Version: 2.1.358-1
+Architecture: iphoneos-arm64
+Maintainer: ratu.sh
+Depends: firmware (>= 17.0), zsh, python3, ldid, curl, ca-certificates, coreutils, zstd, ripgrep, wiki.qaq.ighostvt (>= 1.7.0)
+Conflicts: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
+Replaces: xyz.cypwn.claude-code, io.github.ba31k.claude-code-ios
+Provides: claude-code
+Filename: debs/com.ratush.claude-code-ios_2.1.358-1_iphoneos-arm64.deb
+Size: 65592
+MD5sum: 69cc88ec802de013fee3278d4bbdec36
+SHA1: ad845940bfe521cf8ec8b0e439ceb35ee4eeb895
+SHA256: 4a68d3421ca8d14f5e26b02ecfdc7ff34cc2f2ed6f6805bafe4dd11a21d16bb5
+Section: Tweaks
+Homepage: https://github.com/chelaxian/claude-code-ios
+Description: Unofficial. Native Claude Code 2.1.358 on Dopamine, iOS 17 (tested on 17.0 only). Contains no Claude Code: it downloads Anthropic's build during installation, checks its SHA-256 and adapts it on the device. Tapping the home-screen icon opens it in iGhostVT.
+Author: Anthropic (CLI, downloaded on the device); adapter by Taha Kerem Eris (MIT); iOS 17 loader fix and iGhostVT launcher by ratu.sh
+Name: Claude Code iOS (native)
+
 Package: com.ratush.crontweak
 Version: 1.2.0
 Architecture: iphoneos-arm64e
