@@ -104,11 +104,6 @@
         "Description": "DNS-диагностика для iOS на Dopamine rootless. DNS-запросы по UDP, TCP, проверенному TLS и HTTPS на чистом Python. Поддерживает основные типы записей, обратные запросы IPv4/IPv6, +short и +json. Сервер по умолчанию берётся из resolv.conf Procursus, а не из scoped-резолвера iOS. Для явных тестов используй @server. Итеративный +trace не поддерживается и возвращает ошибку."
       }
     },
-    "com.ratush.lockdown": {
-      "ru": {
-        "Description": "Усиление защиты JavaScriptCore в WebContent. Rootless-порт оригинала от roothide для Dopamine, только iOS 17.0. Включён по умолчанию."
-      }
-    },
     "com.ratush.ratutether": {
       "ru": {
         "Description": "Экспериментальная rootless-маршрутизация точки доступа через VPN или напрямую, с необязательным kill-switch и настройками DNS и TTL."
@@ -184,7 +179,7 @@
     },
     "com.roothide.lockdown": {
       "ru": {
-        "Description": "Усиление защиты JavaScriptCore в WebContent. Оригинальный пакет roothide для RootHide, iOS 15.0+, без изменений (GPL-3.0, github.com/roothide/lockdown). Включён по умолчанию."
+        "Description": "Усиление защиты JavaScriptCore в WebContent, включено по умолчанию. RootHide: оригинальный пакет roothide, iOS 15.0+. Dopamine: rootless-порт, только iOS 17.0."
       }
     }
   }
