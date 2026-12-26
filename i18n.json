@@ -66,7 +66,7 @@
     },
     "com.ratush.claude-code-ios": {
       "ru": {
-        "Description": "Claude Code CLI для Dopamine. Нажатие на иконку на экране Домой открывает Claude Code в iGhostty через фиксированный переход ighostty://claude, который не принимает произвольных команд и аргументов. Основан на последнем JS-релизе (2.1.112), со встроенным Node для iOS с выключенным V8 JIT и ripgrep, пропатченным для iOS."
+        "Description": "Claude Code CLI для Dopamine. Нажатие на иконку на экране Домой открывает новую сессию Claude Code в iGhostVT (нужны iGhostVT и icli). Основан на последнем JS-релизе (2.1.112), со встроенным Node для iOS с выключенным V8 JIT и ripgrep, пропатченным для iOS."
       }
     },
     "com.ratush.crontweak": {
@@ -190,6 +190,11 @@
     "com.icli.icli": {
       "ru": {
         "Description": "Консольная утилита управления iOS на устройстве, нужна для iGhostVT. Официальные сборки OwnGoal Studio без изменений (MIT), iOS 15.0+."
+      }
+    },
+    "c.ghh.corelliumd": {
+      "ru": {
+        "Description": "Процесс-обманка corelliumd: цепочки эксплойтов вроде Coruna прекращают работу, считая, что запущены в Corellium. На джейлбрейке без записи в системный раздел срабатывает только проверка по имени процесса. Если стоит AntiDarkSword, не нужен: в нём такая же обманка."
       }
     }
   }

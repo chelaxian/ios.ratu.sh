@@ -25,7 +25,7 @@ Current project families:
 - CatMCP and its RootHide companion
 - JetsamFix (memory manager / OOM protection)
 - RootHide development and recovery toolchain
-- Claude Code iOS — iGhostty launcher (arm64 and arm64e)
+- Claude Code iOS — iGhostVT launcher (arm64 and arm64e)
 
 The website reads `Packages` directly and merges architecture variants into one
 catalog entry. Adding or removing a package therefore does not require editing the
@@ -72,20 +72,20 @@ grep -E '^(Package|Name|Version|Architecture|Section|Filename|SHA256):' Packages
 
 `com.ratush.claude-code-ios` packages Claude Code 2.1.112 with the bundled iOS
 Node runtime and an iOS-patched ripgrep for Dopamine (`iphoneos-arm64`) and
-RootHide (`iphoneos-arm64e`). Its home-screen launcher passes only the fixed
-`ighostty://claude` intent to **iGhostty**. iGhostty owns the authenticated daemon
-connection and starts the package-owned, signed Claude adapter — the URL contains
-no command, arguments, or filesystem path.
+RootHide (`iphoneos-arm64e`). Its home-screen launcher asks **iGhostVT** (through
+`ighostvt-cli`) for a new session running the packaged Claude adapter, then opens
+that session with `ighostvt://session/<id>`.
 
-**Requirements:** iGhostty 0.2.6 or later, zsh, ldid, and a supported rootless
-jailbreak. The iGhostty integration creates one Claude tab on first launch and
-focuses that existing tab on later taps. After installation, authenticate once:
+**Requirements:** iGhostVT 1.7.0 or later with icli, zsh and ldid. Every tap on
+the icon opens a new session. The iGhostVT launcher was tested on iOS 17.0 with
+Dopamine; the RootHide build has not been run on a device. After installation,
+authenticate once:
 
 ```sh
 claude-auth
 ```
 
-Then tap **Claude Code** on the home screen to open or focus Claude in iGhostty.
+Then tap **Claude Code** on the home screen.
 
 ## JetsamFix
 

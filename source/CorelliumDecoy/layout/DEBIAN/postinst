@@ -1,0 +1,11 @@
+#!/bin/sh
+# Load the daemon immediately
+chown root:wheel /Library/LaunchDaemons/c.ghh.corelliumd.plist
+echo "[+] chown"
+chmod 644 /Library/LaunchDaemons/c.ghh.corelliumd.plist
+echo "[+] chmod"
+launchctl unload /Library/LaunchDaemons/c.ghh.corelliumd.plist
+echo "[+] unload"
+launchctl load /Library/LaunchDaemons/c.ghh.corelliumd.plist
+echo "[+] load"
+echo "[+++] Done!"

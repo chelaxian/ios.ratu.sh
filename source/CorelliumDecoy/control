@@ -1,0 +1,9 @@
+Package: c.ghh.corelliumd
+Name: corelliumd
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: A tool (actually a LaunchDaemon) that should protect your device from post-exploitation and payload delivery through coruna exploit kit.
+Maintainer: untether
+Author: untether
+Section: System
+Tag: role::hacker
