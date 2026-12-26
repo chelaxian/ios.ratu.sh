@@ -284,6 +284,7 @@
     function kindOf(item) {
       if (archivedPackages.has(item.Package)) return 'archive';
       if (libraryPackages.has(item.Package)) return 'libraries';
+      if (securityPackages.has(item.Package)) return 'tweaks';
       if ((item.Section || '').startsWith('Tweaks')) return 'tweaks';
       if (librarySections.has(item.Section)) return 'libraries';
       return toolSections.has(item.Section) ? 'tools' : 'tools';

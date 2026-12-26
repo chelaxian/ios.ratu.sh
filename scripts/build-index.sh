@@ -34,14 +34,26 @@ tweak_packages = {
     'com.thatmarcel.tweaks.neverheardofvpns',
     'me.jjolano.shadow',
 }
+# Shown in the Security section of Sileo; keep in step with securityPackages in index.html.
+security_packages = {
+    'com.eolnmsuk.antidarksword',
+    'com.icraze.boringsslcertfix',
+    'com.icraze.mobilebackupfix',
+    'com.roothide.lockdown',
+    'c.ghh.corelliumd',
+    'sh.ratu.blobswapguard',
+    'sh.ratu.mediaguard',
+}
 blocks = []
 for block in s.split('\n\n'):
     package = re.search(r'(?m)^Package: ([^\r\n]+)$', block)
-    if package and package.group(1) in tweak_packages:
+    name = package.group(1) if package else None
+    section = 'Security' if name in security_packages else 'Tweaks' if name in tweak_packages else None
+    if section:
         if re.search(r'(?m)^Section:', block):
-            block = re.sub(r'(?m)^Section: [^\r\n]*$', 'Section: Tweaks', block)
+            block = re.sub(r'(?m)^Section: [^\r\n]*$', 'Section: ' + section, block)
         else:
-            block += '\nSection: Tweaks'
+            block += '\nSection: ' + section
     blocks.append(block)
 s = '\n\n'.join(blocks)
 p.write_text(s, encoding='utf-8')
