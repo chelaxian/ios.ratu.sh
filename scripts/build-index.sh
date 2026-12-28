@@ -21,10 +21,9 @@ def clean(m):
     value = m.group(1)
     numeric = re.match(r'([0-9]+(?:\.[0-9]+)*(?:-[0-9]+)?)', value)
     return 'Version: ' + (numeric.group(1) if numeric else value)
-# lockdown's Debian revision is part of its rootless release identity.
-# Keep this package's version identical to the distributed DEB.
+# Keep the full Debian versions for lockdown and the Hisn test ports.
 s = '\n\n'.join(
-    block if re.search(r'(?m)^Package: com\.ratush\.lockdown$', block)
+    block if re.search(r'(?m)^Package: (?:com\.ratush\.lockdown|com\.yousef\.hisn)$', block)
     else re.sub(r'(?m)^Version: ([^\r\n]+)$', clean, block)
     for block in s.split('\n\n')
 )
@@ -71,6 +70,8 @@ p = Path('Packages')
 blocks = p.read_text(encoding='utf-8').split('\n\n')
 def patch(block):
     m = re.search(r'(?m)^Package: (.+)$', block)
+    if m and m.group(1) == 'com.yousef.hisn' and not re.search(r'(?m)^Architecture: iphoneos-arm64$', block):
+        return block
     en = i18n.get(m.group(1), {}).get('en') if m else None
     if not en:
         return block

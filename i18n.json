@@ -199,10 +199,10 @@
     },
     "com.yousef.hisn": {
       "en": {
-        "Description": "Four levels of protection for WebKit, images, messages and other iOS components. Official unmodified rootless build by Yousef (MIT, iOS 15+). Level 1 spot-checked on iOS 17.0 with Dopamine; levels 2–4 not tested. Not a replacement for iOS updates."
+        "Description": "Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 spot-checked on iOS 17.0 with Dopamine. Rootful and RootHide are experimental ports: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates."
       },
       "ru": {
-        "Description": "Четыре уровня защиты WebKit, изображений, сообщений и других компонентов iOS. Официальная rootless-сборка Yousef без изменений (MIT, iOS 15+). Уровень 1 частично проверен на iOS 17.0 с Dopamine; уровни 2–4 не проверялись. Не заменяет обновления iOS."
+        "Description": "Четыре уровня защиты WebKit, изображений, сообщений и других компонентов iOS. Официальная Rootless-сборка Yousef (MIT, iOS 15+); уровень 1 частично проверен на iOS 17.0 с Dopamine. Rootful и RootHide — тестовые порты: при первой установке отключены, на устройствах не проверялись, аудит и изменение прав отключены. Не заменяет обновления iOS."
       }
     },
     "c.ghh.anedcvefix": {

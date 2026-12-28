@@ -303,7 +303,8 @@
 
     // Link to the first variant's .deb (default target when clicking the name).
     function debHref(item) {
-      const f = item.variants && item.variants[0] && item.variants[0].filename;
+      const official = item.Package === 'com.yousef.hisn' && item.variants?.find(v => v.architecture === 'iphoneos-arm64');
+      const f = (official || item.variants?.[0])?.filename;
       return f ? `/${f}` : null;
     }
 
