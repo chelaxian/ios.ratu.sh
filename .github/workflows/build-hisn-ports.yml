@@ -1,0 +1,86 @@
+name: Build experimental Hisn ports
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [build/hisn-ports]
+    paths:
+      - 'source/Hisn-ports/**'
+      - '.github/workflows/build-hisn-ports.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  upstream-tests:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Yousef-Dev921/Hisn
+          ref: 1d3519fcba9cae51841f17016bf6491a0a3547c6
+          persist-credentials: false
+      - run: brew install webp
+      - run: make test
+
+  package:
+    runs-on: macos-15
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: rootful
+            theos_repo: theos/theos
+            theos_rev: 304e0799973e8145f32e4ca2de6c747a84b758ce
+          - variant: roothide
+            theos_repo: roothide/theos
+            theos_rev: 038e89b60f86d3a680417554acc19aca51b8f07d
+    env:
+      VARIANT: ${{ matrix.variant }}
+      THEOS_REPO: ${{ matrix.theos_repo }}
+      THEOS_REV: ${{ matrix.theos_rev }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Yousef-Dev921/Hisn
+          ref: 1d3519fcba9cae51841f17016bf6491a0a3547c6
+          path: .hisn-upstream
+          persist-credentials: false
+      - name: Prepare and test the source layout
+        run: |
+          python3 -I source/Hisn-ports/prepare.py "$VARIANT" .hisn-upstream "$RUNNER_TEMP/port"
+          python3 -I source/Hisn-ports/check-source.py "$VARIANT" "$RUNNER_TEMP/port"
+      - name: Install pinned Theos and iOS SDK
+        run: |
+          brew install ldid dpkg xz
+          git init --quiet "$RUNNER_TEMP/theos"
+          git -C "$RUNNER_TEMP/theos" fetch --quiet --depth=1 "https://github.com/$THEOS_REPO.git" "$THEOS_REV"
+          git -C "$RUNNER_TEMP/theos" checkout --quiet --detach FETCH_HEAD
+          git -C "$RUNNER_TEMP/theos" submodule update --init --recursive --depth=1
+          git init --quiet "$RUNNER_TEMP/sdks"
+          git -C "$RUNNER_TEMP/sdks" sparse-checkout set iPhoneOS16.5.sdk
+          git -C "$RUNNER_TEMP/sdks" fetch --quiet --depth=1 https://github.com/theos/sdks.git 4e758fde09452752d94494591eba65624e4aa56e
+          git -C "$RUNNER_TEMP/sdks" checkout --quiet --detach FETCH_HEAD
+          mkdir -p "$RUNNER_TEMP/theos/sdks"
+          mv "$RUNNER_TEMP/sdks/iPhoneOS16.5.sdk" "$RUNNER_TEMP/theos/sdks/"
+          xcodebuild -version
+          echo "THEOS=$RUNNER_TEMP/theos" >> "$GITHUB_ENV"
+      - name: Compile, sign and check the candidate
+        run: |
+          make -C "$RUNNER_TEMP/port" -j3 package FINALPACKAGE=1 PACKAGE_VERSION='1.0.0-1~ratu1'
+          set -- "$RUNNER_TEMP/port"/packages/*.deb
+          test "$#" = 1 && test -f "$1"
+          python3 -I source/Hisn-ports/check-deb.py "$VARIANT" "$1"
+          mkdir -p out
+          cp "$1" out/
+          (cd out && shasum -a 256 ./*.deb > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hisn-${{ matrix.variant }}-untested
+          path: out/
+          if-no-files-found: error
