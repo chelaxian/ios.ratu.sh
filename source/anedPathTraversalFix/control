@@ -1,0 +1,9 @@
+Package: c.ghh.anedcvefix
+Name: anedPathTraversalFix
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: A fix for CVE-2022-32845 - path traversal in aned. Fixed in iOS 15.6. Patches weightBufs exploit.
+Maintainer: untether
+Author: untether
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)

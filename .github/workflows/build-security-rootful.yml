@@ -1,0 +1,30 @@
+name: Build rootful security tweaks
+
+on:
+  push:
+    branches: [security-rootful]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Theos and signing tools
+        run: |
+          brew install ldid dpkg
+          git clone --quiet https://github.com/theos/theos.git "$HOME/theos"
+          git -C "$HOME/theos" checkout --quiet 304e0799973e8145f32e4ca2de6c747a84b758ce
+          git -C "$HOME/theos" submodule update --init --recursive --depth=1
+          echo "THEOS=$HOME/theos" >> "$GITHUB_ENV"
+      - name: Build
+        run: bash scripts/build-security-rootful.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: security-rootful
+          path: out/
+          if-no-files-found: error

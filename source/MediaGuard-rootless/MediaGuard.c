@@ -84,6 +84,8 @@ static OSStatus hook_conv_specific(const AudioStreamBasicDescription *in, const 
 __attribute__((constructor)) static void init(void) {
     void *ek = dlopen("/var/jb/usr/lib/libellekit.dylib", RTLD_NOW);  // Dopamine
     if (!ek) ek = dlopen("@loader_path/.jbroot/usr/lib/libsubstrate.dylib", RTLD_NOW);  // RootHide
+    if (!ek) ek = dlopen("/usr/lib/libsubstrate.dylib", RTLD_NOW);  // rootful
+    if (!ek) ek = dlopen("/Library/Frameworks/CydiaSubstrate.framework/CydiaSubstrate", RTLD_NOW);  // rootful
     void (*hook)(void *, void *, void **) = ek ? (void (*)(void *, void *, void **))dlsym(ek, "MSHookFunction") : NULL;
     if (!hook) return;
     void *io = dlopen("/System/Library/Frameworks/ImageIO.framework/ImageIO", RTLD_NOW);
