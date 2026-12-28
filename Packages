@@ -1,3 +1,51 @@
+Package: c.ghh.anedcvefix
+Version: 0.0.1-1
+Architecture: iphoneos-arm
+Maintainer: untether
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/c.ghh.anedcvefix_0.0.1-1+debug_iphoneos-arm.deb
+Size: 5360
+MD5sum: 87da85552c9097cb9a705150c256c73b
+SHA1: fc3b8e1111f31aff481c1417abb3f8f91c2bfa2b
+SHA256: fd266a613915ee52c9d4b46ab8c95d262a277d08921dd751fb8afec69adda975
+Section: Security
+Description: A fix for CVE-2022-32845 - path traversal in aned. Fixed in iOS 15.6. Patches weightBufs exploit.
+Author: untether
+Name: anedPathTraversalFix
+
+Package: c.ghh.anedcvefix
+Version: 0.0.1-2
+Architecture: iphoneos-arm64e
+Maintainer: untether
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/c.ghh.anedcvefix_0.0.1-2+debug_iphoneos-arm64e.deb
+Size: 9418
+MD5sum: b2b2facf6d33ae39c180f82934550e5f
+SHA1: f95c2a18c8689aefd36b29e3fda42db85b8ad9ab
+SHA256: 7273cfd4fa8be4b5bf5c8cffdf38494c21f7805c45f6195a2c53db0e13c82f56
+Section: Security
+Description: A fix for CVE-2022-32845 - path traversal in aned. Fixed in iOS 15.6. Patches weightBufs exploit.
+Author: untether
+Name: anedPathTraversalFix
+
+Package: c.ghh.anedcvefix
+Version: 0.0.1-2
+Architecture: iphoneos-arm64
+Maintainer: untether
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/c.ghh.anedcvefix_0.0.1-2+debug_iphoneos-arm64.deb
+Size: 5444
+MD5sum: 5a9aae5b3fefc38b966bd607480c3c00
+SHA1: ed1fb1bfcab0722fa4b4cb84a8d0d0415fb75480
+SHA256: 797026c6b4354697b481ab30cbda3680135aa7333f762206a8e531a703ff0e39
+Section: Security
+Description: A fix for CVE-2022-32845 - path traversal in aned. Fixed in iOS 15.6. Patches weightBufs exploit.
+Author: untether
+Name: anedPathTraversalFix
+
 Package: c.ghh.corelliumd
 Version: 0.0.1-5
 Architecture: iphoneos-arm
@@ -13,6 +61,24 @@ Description: A tool (actually a LaunchDaemon) that should protect your device fr
 Tag: role::hacker
 Author: untether
 Name: corelliumd
+
+Package: com.eolnmsuk.antidarksword
+Version: 5.0.1
+Architecture: iphoneos-arm
+Maintainer: EolnMsuk
+Installed-Size: 9260
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Filename: debs/com.eolnmsuk.antidarksword_5.0.1_iphoneos-arm.deb
+Size: 7216404
+MD5sum: 47b7893a6330fcae5f02aabe88453b32
+SHA1: cf5acacf2bdba1e0ec575611ce00cc929c1842d2
+SHA256: 36887934ada7efbb1f14e55b83979adaf4a4faa62354d042517a91328184b8f8
+Section: Security
+Description: Exploit mitigation tweak to defend against WebKit RCE and iMessage zero-click exploits like Coruna / DarkSword / BLASTPASS.
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/antidarkswordprefs/Resources/sicon.png
+Name: AntiDarkSword
+Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
 
 Package: com.eolnmsuk.antidarksword
 Version: 5.0.1
@@ -96,6 +162,22 @@ Name: BoringSSLCertFix
 
 Package: com.icraze.boringsslcertfix
 Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm.deb
+Size: 3120
+MD5sum: 2b6c668ddbbb42da216d5889c161481b
+SHA1: 3d1140aa13db985cf25f38f87e490f71a79d144e
+SHA256: 249d00353f8cd1d63addaf7bc753a416c542d1a9e53e5bce9fe1d7f08b0f826b
+Section: Security
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: iCraze
 Installed-Size: 136
@@ -137,6 +219,22 @@ Size: 3484
 MD5sum: b3da8fdbf1704b8744ea108148bed57b
 SHA1: 120b04f690b21d9c85584ea7c35627c5e2c744a9
 SHA256: 58cc920f479cb054350f02bf1ebffa702d9e22b33630cd0f0df40a37f2791d90
+Section: Security
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm.deb
+Size: 3406
+MD5sum: e974cdb8c358649da40e452546e9940d
+SHA1: 8e13fa75f8c98321e514dabab2a59bd532780764
+SHA256: 2a6090a0094e488bb1f92af7f4653b856cbdbc8dcb378660d9e815176242081c
 Section: Security
 Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
 Author: iCraze
@@ -807,6 +905,21 @@ Name: TGProxyRotation
 
 Package: com.roothide.lockdown
 Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: chelaxian
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.roothide.lockdown_2.0_iphoneos-arm.deb
+Size: 8544
+MD5sum: ded5b3a4c87d5bec54561d9ef780f83b
+SHA1: 87b22b53c5a3c77229f7fcf2e19fdfa15c02b7f1
+SHA256: c0130c7bc9f6c3dd70f3811cafdad6005c2427e7e80ae4c5854f98ab823749d3
+Section: Security
+Description: JavaScriptCore hardening for WebContent, enabled by default. Rootful build of the port; not tested on a device.
+Author: roothide, chelaxian (port)
+Name: lockdown
+
+Package: com.roothide.lockdown
+Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: roothide
 Installed-Size: 136
@@ -1007,6 +1120,21 @@ Name: Twackup (GUI)
 
 Package: sh.ratu.blobswapguard
 Version: 1.4
+Architecture: iphoneos-arm
+Maintainer: chelaxian
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/sh.ratu.blobswapguard_1.4_iphoneos-arm.deb
+Size: 6328
+MD5sum: b901fae6b6ee37f75327a4169b8dec6e
+SHA1: b1ccc12959cb0be2af890e217a8cfa876f848306
+SHA256: 29e0ab635438f482b396faf5925f4d046d156b14781246e1203624a9f536200a
+Section: Security
+Description: Blocks the blobswap sandbox escape via the Shortcuts daemon
+Author: chelaxian
+Name: BlobswapGuard
+
+Package: sh.ratu.blobswapguard
+Version: 1.4
 Architecture: iphoneos-arm64
 Maintainer: chelaxian
 Depends: ellekit, firmware (>= 15.0)
@@ -1045,6 +1173,21 @@ Size: 7206
 MD5sum: 314ea837f11270a636b17bf74c8d09f3
 SHA1: 45a05417723b736b1b395d9a70bc0befb6c20f5e
 SHA256: 657a8278a422d8117159d1d96766dce047448960f80445d2858c2fb13cbae791
+Section: Security
+Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
+Author: chelaxian
+Name: MediaGuard
+
+Package: sh.ratu.mediaguard
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: chelaxian
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/sh.ratu.mediaguard_1.1_iphoneos-arm.deb
+Size: 6888
+MD5sum: 2ec3b9cef0bb57393e34388b3cd77086
+SHA1: 217368bebf330aa557137449c2e749f692e7d03d
+SHA256: 0f6e194bf315765ba6852e33e2f8e383ce1cf1012f5c594348c43b6401a8a4ff
 Section: Security
 Description: Refuses DNG images and APAC audio in messaging and mail apps (mitigates CVE-2025-43300, CVE-2025-31200). ProRAW attachments will not preview there.
 Author: chelaxian
