@@ -1,8 +1,6 @@
 name: Build rootful security tweaks
 
 on:
-  push:
-    branches: [security-rootful]
   workflow_dispatch:
 
 permissions:

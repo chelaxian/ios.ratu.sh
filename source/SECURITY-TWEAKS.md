@@ -11,6 +11,7 @@ For anyone who wants to read the code before installing.
 | [BoringSSLCertFix](BoringSSLCertFix/) | [iCrazeiOS/BoringSSLCertFix](https://github.com/iCrazeiOS/BoringSSLCertFix) | 1.2 | none stated by the author |
 | [MobileBackupFix](MobileBackupFix/) | [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) | 1.0 | none stated by the author |
 | [CorelliumDecoy](CorelliumDecoy/) | [ghh-jb/CorelliumDecoy](https://github.com/ghh-jb/CorelliumDecoy) | 0.0.1-5+debug (rootful only) | GPL-3.0 |
+| [anedPathTraversalFix](anedPathTraversalFix/) | [ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix) | 0.0.1 (commit 8769cc4) | GPL-3.0 |
 
 ## Written for this repository
 
@@ -19,3 +20,4 @@ For anyone who wants to read the code before installing.
 - [lockdown, Dopamine port](Lockdown-rootless/)
 
 RootHide builds of BoringSSLCertFix, MobileBackupFix, BlobswapGuard and MediaGuard: [build script](../scripts/build-security-tweaks.sh).
+Rootful builds of BlobswapGuard, MediaGuard and lockdown, and the RootHide repack of anedPathTraversalFix: [build script](../scripts/build-security-rootful.sh). The other rootful packages are the authors' own releases, unchanged. None of the rootful builds have been run on a device by this repository.

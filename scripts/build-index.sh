@@ -41,6 +41,7 @@ security_packages = {
     'com.icraze.mobilebackupfix',
     'com.roothide.lockdown',
     'c.ghh.corelliumd',
+    'c.ghh.anedcvefix',
     'sh.ratu.blobswapguard',
     'sh.ratu.mediaguard',
 }
@@ -105,7 +106,7 @@ lines = [
     "Codename: ios",
     "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
-    "Description: Rootless and RootHide jailbreak packages",
+    "Description: Rootless, RootHide and rootful jailbreak packages",
     f"Date: {datetime.now(timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')}",
 ]
 

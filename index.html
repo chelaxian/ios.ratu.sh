@@ -151,13 +151,13 @@
           <tr><td>A17</td><td>–</td><td>17.0 – 17.3.1</td></tr>
         </tbody>
       </table>
-      <p data-i18n="compat_note">This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide builds have not been run on a device.</p>
+      <p data-i18n="compat_note">This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide and rootful builds have not been run on a device by this repository.</p>
     </details>
     <div id="catalog" class="loading">Loading…</div>
   </main>
 
   <footer>
-    <span>RootHide · rootless · arm64 · arm64e</span>
+    <span>RootHide · rootless · rootful · arm64 · arm64e</span>
     <nav><a href="/Packages">Packages</a><a href="/Release">Release</a><a href="https://github.com/chelaxian/ios.ratu.sh">GitHub</a></nav>
   </footer>
 
@@ -167,7 +167,7 @@
       en: {
         subtitle: 'Packages for Dopamine (rootless) and RootHide (Relaxin, Bootstrap) jailbreaks',
         compat_title: 'Supported jailbreaks and iOS versions', compat_chip: 'Chip',
-        compat_note: 'This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide builds have not been run on a device.',
+        compat_note: 'This is what the jailbreaks support (Relaxin: 16.1 – 16.4.1 is experimental). Packages have their own requirements and are not tested on every version. The security tweaks were tested only on iOS 17.0 with Dopamine; their RootHide and rootful builds have not been run on a device by this repository.',
         add: 'Add to Sileo', search: 'Search packages', category: 'Package category',
         tab_all: 'All', tab_tweaks: 'Tweaks', tab_security: 'Security', tab_tools: 'Tools', tab_libraries: 'Libraries', tab_archive: 'Archive',
         loading_index: 'Loading index…', reading: 'Reading Packages…',
@@ -183,7 +183,7 @@
       ru: {
         subtitle: 'Пакеты для джейлбрейков Dopamine (rootless) и RootHide (Relaxin, Bootstrap)',
         compat_title: 'Поддерживаемые джейлбрейки и версии iOS', compat_chip: 'Чип',
-        compat_note: 'Это то, что поддерживают сами джейлбрейки (Relaxin: 16.1 – 16.4.1 экспериментально). У пакетов свои требования, и проверены они не на каждой версии. Защитные твики проверялись только на iOS 17.0 с Dopamine; их RootHide-сборки на устройстве не запускались.',
+        compat_note: 'Это то, что поддерживают сами джейлбрейки (Relaxin: 16.1 – 16.4.1 экспериментально). У пакетов свои требования, и проверены они не на каждой версии. Защитные твики проверялись только на iOS 17.0 с Dopamine; их RootHide- и rootful-сборки мы на устройстве не запускали.',
         add: 'Добавить в Sileo', search: 'Поиск по пакетам', category: 'Категория пакетов',
         tab_all: 'Все', tab_tweaks: 'Твики', tab_security: 'Безопасность', tab_tools: 'Инструменты', tab_libraries: 'Библиотеки', tab_archive: 'Архив',
         loading_index: 'Загрузка индекса…', reading: 'Читаю Packages…',
@@ -246,6 +246,7 @@
       'com.icraze.mobilebackupfix',
       'com.roothide.lockdown',
       'c.ghh.corelliumd',
+      'c.ghh.anedcvefix',
       'sh.ratu.blobswapguard',
       'sh.ratu.mediaguard'
     ]);

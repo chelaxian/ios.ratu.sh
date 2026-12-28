@@ -154,32 +154,32 @@
     },
     "com.icraze.boringsslcertfix": {
       "ru": {
-        "Description": "Закрывает CVE-2026-114015: подмену TLS-сертификата (перехват трафика, обход запроса AirDrop). Автор iCrazeiOS; RootHide-версия переупакована без изменения кода. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
+        "Description": "Закрывает CVE-2026-114015: подмену TLS-сертификата (перехват трафика, обход запроса AirDrop). Автор iCrazeiOS; RootHide-версия переупакована без изменения кода, rootful — официальная сборка автора (iOS 12.0+). Проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "com.icraze.mobilebackupfix": {
       "ru": {
-        "Description": "Закрывает CVE-2026-145459: вредоносная база SQLite при резервном копировании. Автор iCrazeiOS; RootHide-версия переупакована без изменения кода. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
+        "Description": "Закрывает CVE-2026-145459: вредоносная база SQLite при резервном копировании. Автор iCrazeiOS; RootHide-версия переупакована без изменения кода, rootful — официальная сборка автора. Проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "com.eolnmsuk.antidarksword": {
       "ru": {
-        "Description": "Снижает риск от веб-эксплойтов (Coruna, DarkSword) и атак через сообщения: отключает JIT, меняет User-Agent, блокирует вложения. Автор EolnMsuk, GPL-3.0, официальные сборки без изменений. Dopamine и RootHide, iOS 15.0+."
+        "Description": "Снижает риск от веб-эксплойтов (Coruna, DarkSword) и атак через сообщения: отключает JIT, меняет User-Agent, блокирует вложения. После установки включите защиту в Настройках. Автор EolnMsuk, GPL-3.0, официальные сборки без изменений. Dopamine, RootHide и rootful, iOS 15.0+."
       }
     },
     "sh.ratu.blobswapguard": {
       "ru": {
-        "Description": "Не даёт сторонним приложениям читать чужие файлы через службу «Команд» (hotd0g / blobswap). Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
+        "Description": "Не даёт сторонним приложениям читать чужие файлы через службу «Команд» (hotd0g / blobswap). Dopamine, RootHide и rootful, iOS 15.0+. Проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "sh.ratu.mediaguard": {
       "ru": {
-        "Description": "Отклоняет DNG-картинки и звук APAC в мессенджерах и почте (CVE-2025-43300, CVE-2025-31200). Снимки ProRAW там не откроются. Dopamine и RootHide, iOS 15.0+; проверено только на iOS 17.0 (Dopamine)."
+        "Description": "Отклоняет DNG-картинки и звук APAC в мессенджерах и почте (CVE-2025-43300, CVE-2025-31200). Снимки ProRAW там не откроются. Dopamine и RootHide — iOS 15.0+, rootful — iOS 14.0+. Проверено только на iOS 17.0 (Dopamine)."
       }
     },
     "com.roothide.lockdown": {
       "ru": {
-        "Description": "Усиление защиты JavaScriptCore в WebContent, включено по умолчанию. RootHide: оригинальный пакет roothide, iOS 15.0+. Dopamine: rootless-порт, только iOS 17.0."
+        "Description": "Усиление защиты JavaScriptCore в WebContent, включено по умолчанию. RootHide: оригинальный пакет roothide, iOS 15.0+. Dopamine: rootless-порт, только iOS 17.0. Rootful: сборка порта, iOS 15.0+, на устройстве не проверялась."
       }
     },
     "wiki.qaq.ighostvt": {
@@ -195,6 +195,11 @@
     "c.ghh.corelliumd": {
       "ru": {
         "Description": "Только для rootful-джейлбрейков. Процесс-обманка corelliumd: цепочка эксплойтов Coruna прекращает работу, считая, что запущена в Corellium. Официальная сборка автора ghh-jb без изменений, GPL-3.0. На Dopamine и RootHide обманка по имени процесса есть в AntiDarkSword."
+      }
+    },
+    "c.ghh.anedcvefix": {
+      "ru": {
+        "Description": "Закрывает CVE-2022-32845: обход каталога в службе aned (цепочка weightBufs). Нужен только на iOS ниже 15.6, там Apple исправила ошибку сама. Автор ghh-jb, GPL-3.0; rootful и rootless — официальные сборки, RootHide-версия переупакована без изменения кода и на устройстве не проверялась."
       }
     }
   }
