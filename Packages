@@ -982,9 +982,43 @@ SHA1: d2e307fe6476df7dd55167e7ec77037021f47957
 SHA256: 554e7555b9e60623e6acd32da597c3e456a6ea2f3738516aea6b7add4b0f3741
 Section: Security
 Homepage: https://github.com/Yousef-Dev921/Hisn
-Description: Four levels of protection for WebKit, images, messages and other iOS components. Official unmodified rootless build by Yousef (MIT, iOS 15+). Level 1 spot-checked on iOS 17.0 with Dopamine; levels 2–4 not tested. Not a replacement for iOS updates.
+Description: Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 spot-checked on iOS 17.0 with Dopamine. Rootful and RootHide are experimental ports: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates.
 Author: Yousef <https://x.com/yousef_dev921>
 Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png
+Name: Hisn
+
+Package: com.yousef.hisn
+Version: 1.0.0-1~ratu1
+Architecture: iphoneos-arm64e
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3204
+Depends: roothide, mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.0-1~ratu1_iphoneos-arm64e.deb
+Size: 545094
+MD5sum: 05545050cc6fb7f91b87d1a9f762345c
+SHA1: e0e36009f14f3ed00df978e665c3c13ce55f358b
+SHA256: 91863e18295bbb4a709e9763bda458d9e1af1de7dd6b23f4a0eb491bce11e93c
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Hisn v1.0.0 experimental roothide port. Disabled at installation. Not device-tested.
+Author: Yousef <https://x.com/yousef_dev921>
+Name: Hisn
+
+Package: com.yousef.hisn
+Version: 1.0.0-1~ratu1
+Architecture: iphoneos-arm
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3188
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.0-1~ratu1_iphoneos-arm.deb
+Size: 543462
+MD5sum: 6df1a472bb70b80db69f76c5554d62fa
+SHA1: 5a2b88b2be7db164fcc2002848d2cfd4df010122
+SHA256: 4ce56244724b22a6a6a1e770edfac5e73167e9bb82a9a7e162aafaf13d10c801
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Hisn v1.0.0 experimental rootful port. Disabled at installation. Not device-tested.
+Author: Yousef <https://x.com/yousef_dev921>
 Name: Hisn
 
 Package: me.jjolano.fmwk.hookkit
