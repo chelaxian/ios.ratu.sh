@@ -12,6 +12,7 @@ For anyone who wants to read the code before installing.
 | [MobileBackupFix](MobileBackupFix/) | [iCrazeiOS/MobileBackupFix](https://github.com/iCrazeiOS/MobileBackupFix) | 1.0 | none stated by the author |
 | [CorelliumDecoy](CorelliumDecoy/) | [ghh-jb/CorelliumDecoy](https://github.com/ghh-jb/CorelliumDecoy) | 0.0.1-5+debug (rootful only) | GPL-3.0 |
 | [anedPathTraversalFix](anedPathTraversalFix/) | [ghh-jb/anedPathTraversalFix](https://github.com/ghh-jb/anedPathTraversalFix) | 0.0.1 (commit 8769cc4) | GPL-3.0 |
+| [Hisn v1.0.0 source](https://github.com/Yousef-Dev921/Hisn/tree/v1.0.0) | [Official release](https://github.com/Yousef-Dev921/Hisn/releases/tag/v1.0.0) | 1.0.0 (rootless only) | [MIT](../licenses/hisn/LICENSE) |
 
 ## Written for this repository
 

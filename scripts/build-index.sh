@@ -42,6 +42,7 @@ security_packages = {
     'com.roothide.lockdown',
     'c.ghh.corelliumd',
     'c.ghh.anedcvefix',
+    'com.yousef.hisn',
     'sh.ratu.blobswapguard',
     'sh.ratu.mediaguard',
 }

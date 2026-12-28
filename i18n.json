@@ -197,6 +197,14 @@
         "Description": "Только для rootful-джейлбрейков. Процесс-обманка corelliumd: цепочка эксплойтов Coruna прекращает работу, считая, что запущена в Corellium. Официальная сборка автора ghh-jb без изменений, GPL-3.0. На Dopamine и RootHide обманка по имени процесса есть в AntiDarkSword."
       }
     },
+    "com.yousef.hisn": {
+      "en": {
+        "Description": "Four levels of protection for WebKit, images, messages and other iOS components. Official unmodified rootless build by Yousef (MIT, iOS 15+). Level 1 spot-checked on iOS 17.0 with Dopamine; levels 2–4 not tested. Not a replacement for iOS updates."
+      },
+      "ru": {
+        "Description": "Четыре уровня защиты WebKit, изображений, сообщений и других компонентов iOS. Официальная rootless-сборка Yousef без изменений (MIT, iOS 15+). Уровень 1 частично проверен на iOS 17.0 с Dopamine; уровни 2–4 не проверялись. Не заменяет обновления iOS."
+      }
+    },
     "c.ghh.anedcvefix": {
       "ru": {
         "Description": "Закрывает CVE-2022-32845: обход каталога в службе aned (цепочка weightBufs). Нужен только на iOS ниже 15.6, там Apple исправила ошибку сама. Автор ghh-jb, GPL-3.0; rootful и rootless — официальные сборки, RootHide-версия переупакована без изменения кода и на устройстве не проверялась."

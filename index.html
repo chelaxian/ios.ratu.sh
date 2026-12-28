@@ -77,7 +77,8 @@
       display: -webkit-box; margin: 7px 0 0; overflow: hidden; color: #b7bdc6;
       font-size: 13px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 3;
     }
-    .package-meta { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; max-width: 220px; }
+    .package-meta { display: grid; gap: 5px; max-width: 260px; }
+    .tag-line { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; }
     .tag { padding: 4px 7px; border: 1px solid #3a4048; border-radius: 5px; color: #c8cdd4; font-size: 11px; white-space: nowrap; }
     .tag.roothide { border-color: #3b8173; color: #7fd0bd; }
     .tag.rootless { border-color: #326f91; color: #79bfe6; }
@@ -103,7 +104,8 @@
       .segments button { padding: 0 4px; font-size: 11px; }
       .package-row { grid-template-columns: 38px minmax(0, 1fr); }
       .package-symbol { width: 38px; height: 38px; }
-      .package-meta { grid-column: 2; justify-content: flex-start; max-width: none; }
+      .package-meta { grid-column: 2; max-width: none; }
+      .tag-line { justify-content: flex-start; }
     }
   </style>
 <script>window.addEventListener("error",function(e){var c=document.getElementById("catalog");if(c){c.className="empty error";c.textContent="Script error: "+e.message+" ("+(e.lineno||0)+")";}});</script></head>
@@ -247,6 +249,7 @@
       'com.roothide.lockdown',
       'c.ghh.corelliumd',
       'c.ghh.anedcvefix',
+      'com.yousef.hisn',
       'sh.ratu.blobswapguard',
       'sh.ratu.mediaguard'
     ]);
@@ -352,7 +355,7 @@
               <p class="package-description">${escapeHtml(dylibText(item))}</p>
               <div class="package-id muted">${escapeHtml(t('injection'))} ${escapeHtml(meta)}</div>
             </div>
-            <div class="package-meta">${dylibTags(item)}</div>
+            <div class="package-meta"><div class="tag-line">${dylibTags(item)}</div></div>
           </li>`;
       }).join('');
       return `<section class="package-group"><h2 class="group-heading"><span>${escapeHtml(t('group_dylibs'))}</span><span class="group-count">${visible.length}</span></h2><ul class="package-list">${rows}</ul></section>`;
@@ -421,7 +424,7 @@
               <div class="package-id">${escapeHtml(item.Package)}</div>
               <p class="package-description">${escapeHtml(pkgText(item, 'Description'))}</p>
             </div>
-            <div class="package-meta">${versionTags(item)}${archTags(item)}</div>
+            <div class="package-meta"><div class="tag-line">${versionTags(item)}</div><div class="tag-line">${archTags(item)}</div></div>
           </li>`;
         }).join('');
         return `<section class="package-group"><h2 class="group-heading"><span>${title}</span><span class="group-count">${items.length}</span></h2><ul class="package-list">${rows}</ul></section>`;
