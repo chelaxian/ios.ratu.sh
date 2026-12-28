@@ -969,6 +969,24 @@ Description: Hides common local signs of a VPN without switching the route. Root
 Author: thatmarcel
 Name: NeverHeardOfVPNs Ratu
 
+Package: com.yousef.hisn
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3228
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.0_iphoneos-arm64.deb
+Size: 550874
+MD5sum: a3afcce0f3f893962c35f4c93a38d1da
+SHA1: d2e307fe6476df7dd55167e7ec77037021f47957
+SHA256: 554e7555b9e60623e6acd32da597c3e456a6ea2f3738516aea6b7add4b0f3741
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Four levels of protection for WebKit, images, messages and other iOS components. Official unmodified rootless build by Yousef (MIT, iOS 15+). Level 1 spot-checked on iOS 17.0 with Dopamine; levels 2–4 not tested. Not a replacement for iOS updates.
+Author: Yousef <https://x.com/yousef_dev921>
+Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png
+Name: Hisn
+
 Package: me.jjolano.fmwk.hookkit
 Version: 3.0.5-1
 Architecture: iphoneos-arm64
