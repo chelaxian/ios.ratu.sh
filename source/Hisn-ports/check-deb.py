@@ -35,7 +35,7 @@ def check(variant, deb):
     expected_arch = 'iphoneos-arm64e' if roothide else 'iphoneos-arm'
     assert run('dpkg-deb', '-f', deb, 'Architecture') == expected_arch
     assert run('dpkg-deb', '-f', deb, 'Package') == 'com.yousef.hisn'
-    assert run('dpkg-deb', '-f', deb, 'Version').startswith('1.0.0-1~ratu')
+    assert run('dpkg-deb', '-f', deb, 'Version').startswith('1.0.2-1~ratu')
     if roothide:
         assert 'roothide' in run('dpkg-deb', '-f', deb, 'Depends')
     with tempfile.TemporaryDirectory() as tmp:

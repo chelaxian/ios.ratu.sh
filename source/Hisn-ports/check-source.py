@@ -36,7 +36,7 @@ def check(variant, port):
             'launchctl': '#!/bin/sh\nprintf "%s\\n" "$*" >> calls\n',
             'hisnctl': '''#!/bin/sh
 case "$1" in
-  version) echo 'hisnctl 1.0.0';;
+  version) echo 'hisnctl 1.0.2';;
   apply) test -f etc/hisn/disabled || exit 3; printf 'enabled=0\\n' > etc/hisn/policy.conf; echo 'applied safely' >> calls;;
   *) exit 2;;
 esac

@@ -20,7 +20,7 @@ checkout() {
 
 xcodebuild -version
 brew install ldid dpkg xz
-checkout https://github.com/Yousef-Dev921/Hisn.git 1d3519fcba9cae51841f17016bf6491a0a3547c6 "$work/upstream"
+checkout https://github.com/Yousef-Dev921/Hisn.git 5884ad5932dc88cf0cb9e607de891781c76d4377 "$work/upstream"
 checkout "https://github.com/$theos_repo.git" "$theos_rev" "$work/theos"
 git -C "$work/theos" submodule update --init --recursive --depth=1
 
@@ -34,7 +34,7 @@ export THEOS="$work/theos"
 
 python3 -I source/Hisn-ports/prepare.py "$1" "$work/upstream" "$work/port"
 python3 -I source/Hisn-ports/check-source.py "$1" "$work/port"
-make -C "$work/port" -j3 package FINALPACKAGE=1 PACKAGE_VERSION='1.0.0-1~ratu1'
+make -C "$work/port" -j3 package FINALPACKAGE=1 PACKAGE_VERSION='1.0.2-1~ratu1'
 packages=("$work/port"/packages/*.deb)
 [[ "${#packages[@]}" = 1 && -f "${packages[0]}" ]]
 python3 -I source/Hisn-ports/check-deb.py "$1" "${packages[0]}"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare one opt-in test port from an unmodified Hisn v1.0.0 tree."""
+"""Prepare one opt-in test port from an unmodified Hisn v1.0.2 tree."""
 import argparse
 import json
 import plistlib
@@ -44,7 +44,7 @@ def prepare(src: Path, dest: Path, variant: str) -> None:
     edit('control', 'Depends: mobilesubstrate', 'Depends: ' + ('' if rootful else 'roothide, ') + 'mobilesubstrate')
     edit('control', 'Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png\n', '')
     text = re.sub(r'(?m)^Description: [^\n]*\n(?: [^\n]*\n)*',
-                  f'Description: Hisn v1.0.0 experimental {variant} port. Disabled at installation. Not device-tested.\n', read('control'))
+                  f'Description: Hisn v1.0.2 experimental {variant} port. Disabled at installation. Not device-tested.\n', read('control'))
     write('control', text)
     # Upstream compatibility reports refer to upstream builds, not to these ports.
     write('db/devices.json', json.dumps({'devices': []}) + '\n')
