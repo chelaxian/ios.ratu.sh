@@ -1315,16 +1315,16 @@ Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Name: iGhostty
 
 Package: wiki.qaq.ighostvt
-Version: 1.7.8-482
-Architecture: iphoneos-arm64
+Version: 1.7.8-483
+Architecture: iphoneos-arm64e
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
-Installed-Size: 18312
+Installed-Size: 18328
 Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
-Filename: debs/wiki.qaq.ighostvt_1.7.8-482_iphoneos-arm64.deb
-Size: 7180106
-MD5sum: 5449d74aa2f3bbcbf74ddbd34631e990
-SHA1: cd1ffb60334189821ce3f46ac06f57065f18ecdb
-SHA256: f43d3d5128fa1c5a50972568292fc75da4b69a249b1c1b3859672cd92cab1048
+Filename: debs/wiki.qaq.ighostvt_1.7.8-483_iphoneos-arm64e.deb
+Size: 7183796
+MD5sum: db1a78f2257ff7c884b6e38c593ad93a
+SHA1: 9f02bcf6cc11b3b8bddc0bfea829469ae89a734e
+SHA256: 346b78f6a6bc804800c1d255fc79eae252e249cbee1c4a8fc0d54a88345cdfc6
 Section: Utilities
 Priority: optional
 Description: Ghostty-powered terminal for iOS
@@ -1339,16 +1339,16 @@ Name: iGhostVT
 Sileodepiction: https://owngoal-dev.github.io/iGhostVT/depiction.json
 
 Package: wiki.qaq.ighostvt
-Version: 1.7.8-482
-Architecture: iphoneos-arm64e
+Version: 1.7.8-483
+Architecture: iphoneos-arm64
 Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
-Installed-Size: 18312
+Installed-Size: 18328
 Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0), shell-cmds
-Filename: debs/wiki.qaq.ighostvt_1.7.8-482_iphoneos-arm64e.deb
-Size: 7180280
-MD5sum: 8755abf43ee9ead12c6a6951d4a358a8
-SHA1: 5f5f8bf69eb153fdf3cc9e0b980e1d7e7b1152b4
-SHA256: e289777acea9a07bb8b17b327911716912eacb5140e68e446b6c761b036a8963
+Filename: debs/wiki.qaq.ighostvt_1.7.8-483_iphoneos-arm64.deb
+Size: 7184308
+MD5sum: 45dbea70e1c128c336721777474a5fd7
+SHA1: 4e49e6e1d71b23b284eef336c3ac4570f76b3e94
+SHA256: a1827342bcce8ac8c1dedc2b75c846a10486aa335bd978a6b2750598cc5a1c3f
 Section: Utilities
 Priority: optional
 Description: Ghostty-powered terminal for iOS
