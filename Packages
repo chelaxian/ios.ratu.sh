@@ -970,24 +970,6 @@ Author: thatmarcel
 Name: NeverHeardOfVPNs Ratu
 
 Package: com.yousef.hisn
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Yousef <https://x.com/yousef_dev921>
-Installed-Size: 3228
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.yousef.hisn_1.0.0_iphoneos-arm64.deb
-Size: 550874
-MD5sum: a3afcce0f3f893962c35f4c93a38d1da
-SHA1: d2e307fe6476df7dd55167e7ec77037021f47957
-SHA256: 554e7555b9e60623e6acd32da597c3e456a6ea2f3738516aea6b7add4b0f3741
-Section: Security
-Homepage: https://github.com/Yousef-Dev921/Hisn
-Description: Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 spot-checked on iOS 17.0 with Dopamine. Rootful and RootHide are experimental ports: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates.
-Author: Yousef <https://x.com/yousef_dev921>
-Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png
-Name: Hisn
-
-Package: com.yousef.hisn
 Version: 1.0.0-1~ratu1
 Architecture: iphoneos-arm64e
 Maintainer: Yousef <https://x.com/yousef_dev921>
@@ -1019,6 +1001,24 @@ Section: Security
 Homepage: https://github.com/Yousef-Dev921/Hisn
 Description: Hisn v1.0.0 experimental rootful port. Disabled at installation. Not device-tested.
 Author: Yousef <https://x.com/yousef_dev921>
+Name: Hisn
+
+Package: com.yousef.hisn
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3236
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.2_iphoneos-arm64.deb
+Size: 560776
+MD5sum: 09b637566fefcfec159ea3762a738694
+SHA1: b1c58b7adb5fd834a883f6fa44b5fcfff6e258ea
+SHA256: f9328c3bdb4800ae67e1a5806ce3baba9a2b20fd3414711e8fe356b6309e9e17
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 of version 1.0.0 spot-checked on iOS 17.0 with Dopamine, 1.0.2 not device-tested by us. Rootful and RootHide are experimental ports of 1.0.0 without the DNG check fix from 1.0.1: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates.
+Author: Yousef <https://x.com/yousef_dev921>
+Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png
 Name: Hisn
 
 Package: me.jjolano.fmwk.hookkit
