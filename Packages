@@ -970,40 +970,6 @@ Author: thatmarcel
 Name: NeverHeardOfVPNs Ratu
 
 Package: com.yousef.hisn
-Version: 1.0.0-1~ratu1
-Architecture: iphoneos-arm64e
-Maintainer: Yousef <https://x.com/yousef_dev921>
-Installed-Size: 3204
-Depends: roothide, mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.yousef.hisn_1.0.0-1~ratu1_iphoneos-arm64e.deb
-Size: 545094
-MD5sum: 05545050cc6fb7f91b87d1a9f762345c
-SHA1: e0e36009f14f3ed00df978e665c3c13ce55f358b
-SHA256: 91863e18295bbb4a709e9763bda458d9e1af1de7dd6b23f4a0eb491bce11e93c
-Section: Security
-Homepage: https://github.com/Yousef-Dev921/Hisn
-Description: Hisn v1.0.0 experimental roothide port. Disabled at installation. Not device-tested.
-Author: Yousef <https://x.com/yousef_dev921>
-Name: Hisn
-
-Package: com.yousef.hisn
-Version: 1.0.0-1~ratu1
-Architecture: iphoneos-arm
-Maintainer: Yousef <https://x.com/yousef_dev921>
-Installed-Size: 3188
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.yousef.hisn_1.0.0-1~ratu1_iphoneos-arm.deb
-Size: 543462
-MD5sum: 6df1a472bb70b80db69f76c5554d62fa
-SHA1: 5a2b88b2be7db164fcc2002848d2cfd4df010122
-SHA256: 4ce56244724b22a6a6a1e770edfac5e73167e9bb82a9a7e162aafaf13d10c801
-Section: Security
-Homepage: https://github.com/Yousef-Dev921/Hisn
-Description: Hisn v1.0.0 experimental rootful port. Disabled at installation. Not device-tested.
-Author: Yousef <https://x.com/yousef_dev921>
-Name: Hisn
-
-Package: com.yousef.hisn
 Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: Yousef <https://x.com/yousef_dev921>
@@ -1016,9 +982,43 @@ SHA1: b1c58b7adb5fd834a883f6fa44b5fcfff6e258ea
 SHA256: f9328c3bdb4800ae67e1a5806ce3baba9a2b20fd3414711e8fe356b6309e9e17
 Section: Security
 Homepage: https://github.com/Yousef-Dev921/Hisn
-Description: Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 of version 1.0.0 spot-checked on iOS 17.0 with Dopamine, 1.0.2 not device-tested by us. Rootful and RootHide are experimental ports of 1.0.0 without the DNG check fix from 1.0.1: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates.
+Description: Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 of version 1.0.0 spot-checked on iOS 17.0 with Dopamine, 1.0.2 not device-tested by us. Rootful and RootHide are experimental ports of 1.0.2: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates.
 Author: Yousef <https://x.com/yousef_dev921>
 Icon: file:///var/jb/Library/PreferenceBundles/HisnPrefs.bundle/icon@3x.png
+Name: Hisn
+
+Package: com.yousef.hisn
+Version: 1.0.2-1~ratu1
+Architecture: iphoneos-arm
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3188
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.2-1~ratu1_iphoneos-arm.deb
+Size: 544756
+MD5sum: d6285587c03fecc4d38852e1928897bc
+SHA1: 993b2c814c415498c4ae7f6ce2571e69d8ff6c91
+SHA256: 861439ebe690ac223f891331dfa3b638983f9b69545156d3e2d6fc25ec9fefd7
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Hisn v1.0.2 experimental rootful port. Disabled at installation. Not device-tested.
+Author: Yousef <https://x.com/yousef_dev921>
+Name: Hisn
+
+Package: com.yousef.hisn
+Version: 1.0.2-1~ratu1
+Architecture: iphoneos-arm64e
+Maintainer: Yousef <https://x.com/yousef_dev921>
+Installed-Size: 3204
+Depends: roothide, mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: debs/com.yousef.hisn_1.0.2-1~ratu1_iphoneos-arm64e.deb
+Size: 546426
+MD5sum: 3599c4b27bd6634fb8f0b9e488b127a6
+SHA1: d2b01623a39a84db1e28411fc610545645ab67ff
+SHA256: 076f7ad7213e9438478b59b2212ff58583a82ed7417a4f4b335109f6c3a2eafe
+Section: Security
+Homepage: https://github.com/Yousef-Dev921/Hisn
+Description: Hisn v1.0.2 experimental roothide port. Disabled at installation. Not device-tested.
+Author: Yousef <https://x.com/yousef_dev921>
 Name: Hisn
 
 Package: me.jjolano.fmwk.hookkit
