@@ -199,10 +199,10 @@
     },
     "com.yousef.hisn": {
       "en": {
-        "Description": "Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 of version 1.0.0 spot-checked on iOS 17.0 with Dopamine, 1.0.2 not device-tested by us. Rootful and RootHide are experimental ports of 1.0.0 without the DNG check fix from 1.0.1: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates."
+        "Description": "Four levels of protection for WebKit, images, messages and other iOS components. Official Rootless build by Yousef (MIT, iOS 15+); level 1 of version 1.0.0 spot-checked on iOS 17.0 with Dopamine, 1.0.2 not device-tested by us. Rootful and RootHide are experimental ports of 1.0.2: initially disabled, not tested on devices, permission auditing and changes disabled. Not a replacement for iOS updates."
       },
       "ru": {
-        "Description": "Четыре уровня защиты WebKit, изображений, сообщений и других компонентов iOS. Официальная Rootless-сборка Yousef (MIT, iOS 15+); уровень 1 версии 1.0.0 частично проверен на iOS 17.0 с Dopamine, 1.0.2 мы на устройстве не проверяли. Rootful и RootHide — тестовые порты версии 1.0.0 без исправления проверки DNG из 1.0.1: при первой установке отключены, на устройствах не проверялись, аудит и изменение прав отключены. Не заменяет обновления iOS."
+        "Description": "Четыре уровня защиты WebKit, изображений, сообщений и других компонентов iOS. Официальная Rootless-сборка Yousef (MIT, iOS 15+); уровень 1 версии 1.0.0 частично проверен на iOS 17.0 с Dopamine, 1.0.2 мы на устройстве не проверяли. Rootful и RootHide — тестовые порты версии 1.0.2: при первой установке отключены, на устройствах не проверялись, аудит и изменение прав отключены. Не заменяет обновления iOS."
       }
     },
     "c.ghh.anedcvefix": {
